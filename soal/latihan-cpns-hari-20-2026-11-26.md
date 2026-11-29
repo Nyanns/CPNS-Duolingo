@@ -3,6 +3,8 @@
 
 *CATATAN ARSIP: file ini direkonstruksi 27 Nov 2026 dari sesi live di aplikasi (slug `hari-20`, id 43) karena run terjadwal 26 Nov gagal terpotong di batas token dan file arsip aslinya hilang. Isi soal, opsi, skor, kunci, pembahasan, dan jebakan di bawah ini SAMA PERSIS dengan yang tersimpan di aplikasi — ditranskripsi otomatis dari `getsession(43)`. Pelajaran fundamental diringkas dari STANDAR-SOAL.md v23 (Butir 10 / Standar Brutal) karena teks pelajaran asli ikut hilang bersama run tersebut.*
 
+*Catatan status (PERBAIKAN POLA AUDIT GEMINI, 28 Nov 2026): teks 30/30 opsi ditulis ulang dari bank live (gaya "Anda ..."; templat skor-1 "Mencatat … petugas akan menghubunginya" dan padding "sepenuhnya"/"bersama-sama" dihapus); stem, kunci (A6/B6/C6/D6/E6), skor, dan pembahasan TIDAK berubah. Soal di bawah ini disinkronkan dari live aplikasi pada 28 Nov 2026.*
+
 Sesuai rotasi mingguan: Kamis = TKP. Semua 30 soal di bawah ini BARU — 5 soal per aspek TKP KepmenPANRB 674/2026 (pelayanan publik, jejaring kerja, sosial budaya, adaptasi TIK, profesionalisme, anti radikalisme). Soal dibuat dari pola yang sama dengan soal SKD 2023–2024 (bukan soal resmi BKN — BKN tidak mempublikasikan soal SKD). Di aplikasi web, soal-soal ini dikerjakan dengan klik; file ini adalah arsip.
 
 ## Pelajaran fundamental: TKP HOTS — ketika semua opsi tampak benar
@@ -19,330 +21,330 @@ Rumus 5 poin v2: **AKTIF + KONKRET + PROSEDURAL + LIBATKAN PIHAK TEPAT + JEJAK T
 
 **1.** Anda bertugas di puskesmas dan hari ini Anda memegang loket pendaftaran pasien. Seorang lansia datang tanpa pendamping untuk mengambil surat rujukan ke rumah sakit, tetapi dokter yang berwenang menandatangani rujukan sedang dinas luar hingga besok pagi. Antrean pasien di belakangnya sudah panjang, dan rujukan itu dibutuhkan untuk jadwal kontrol besok siang. Langkah Anda yang paling tepat adalah…
 
-A. Meminta lansia itu menunggu di ruang tunggu sampai dokter kembali besok pagi, lalu mengarahkan antrean pasien lain agar tetap berjalan. *(skor 3)*
-B. Menghubungi dokter melalui telepon untuk meminta persetujuan rujukan, lalu menyiapkan surat itu agar tinggal ditandatangani saat dokter kembali. *(skor 4)*
-C. Menghubungi dokter melalui telepon untuk persetujuan rujukan, lalu mencatat persetujuan tersebut dalam buku layanan sebelum pasien pulang. *(skor 5)*
-D. Mengarahkan lansia itu kembali besok pagi saat dokter sudah bertugas lagi, lalu melayani pasien berikutnya dalam antrean. *(skor 2)*
-E. Mencatat nama lansia itu dalam daftar tunggu rujukan, lalu menyampaikan bahwa petugas akan menghubunginya setelah dokter kembali. *(skor 1)*
+A. Anda minta lansia menunggu di ruang tunggu dan arahkan antrean lain agar pelayanan tetap berjalan lancar *(skor 3)*
+B. Anda hubungi dokter melalui telepon dan siapkan surat rujukan agar tinggal ditandatangani saat dokter kembali *(skor 4)*
+C. Anda telepon dokter untuk persetujuan rujukan dan catat persetujuan itu dalam buku layanan sebelum pasien pulang *(skor 5)*
+D. Anda arahkan lansia kembali besok pagi dan layani pasien berikutnya dalam antrean yang sudah panjang *(skor 2)*
+E. Anda catat nama lansia dalam daftar tunggu rujukan dan sampaikan petugas akan menghubunginya setelah dokter kembali *(skor 1)*
 
 **Kunci: C (skor 5).** (1) C adalah kunci karena rujukan itu disetujui dokter melalui telepon dan persetujuan itu dicatat dalam buku layanan sebelum pasien pulang — pasien terbantu hari ini, keputusan sah secara prosedural, dan jejaknya bisa dipertanggungjawabkan. Pembeda prosedural dari B: B menghubungi dokter dan menyiapkan surat, tetapi persetujuan lisan itu berhenti tanpa catatan; C mencatatnya, sehingga rujukan itu sah dan bisa dijelaskan bila dipertanyakan. (2) Langkah & skor: A=3, B=4, C=5, D=2, E=1. Langkah: hubungi dokter melalui telepon → minta persetujuan rujukan → catat persetujuan dalam buku layanan. (3) Trik: persetujuan lisan dari pejabat berwenang selalu butuh jejak tertulis — jawaban 5 poin melayani warga itu SEKALIGUS membuat keputusannya sah dan terlacak. (4) Jebakan: B terasa lengkap karena surat disiapkan, tapi persetujuan tanpa catatan bisa disangkal dan pasien pulang tanpa kepastian.
 **Jebakan:** B terasa lengkap karena surat disiapkan, tapi persetujuan tanpa catatan bisa disangkal dan pasien pulang tanpa kepastian.
 
 **2.** Anda bertugas di kantor pelayanan pajak daerah dan hari ini terakhir masa potongan denda keterlambatan. Seorang wajib pajak datang membawa bukti pembayaran dari bank, tetapi data pembayarannya belum muncul di sistem karena migrasi data yang masih berjalan. Antrean di belakangnya makin panjang, sementara petugas verifikasi sedang menangani antrean di loket lain. Langkah Anda yang paling tepat adalah…
 
-A. Meminta wajib pajak itu kembali besok setelah migrasi data selesai dan potongan dendanya sudah berakhir, lalu melayani antrean berikutnya. *(skor 2)*
-B. Memeriksa bukti pembayaran dari bank itu, lalu menerbitkan tanda terima sementara agar wajib pajak itu tetap mendapat potongan denda hari ini. *(skor 4)*
-C. Menjelaskan kepada wajib pajak itu bahwa sistem sedang migrasi, lalu memintanya menunggu di ruang tunggu sampai datanya muncul. *(skor 3)*
-D. Mencatat nama wajib pajak itu beserta nomor bukti pembayarannya, lalu menyampaikan bahwa petugas akan menghubunginya setelah migrasi selesai. *(skor 1)*
-E. Menerbitkan tanda terima sementara berdasarkan bukti pembayaran dari bank itu, lalu mencatat pembayaran itu dalam buku verifikasi manual. *(skor 5)*
+A. Anda minta wajib pajak kembali besok pagi dan layani antrean berikutnya setelah masa potongan dendanya berakhir *(skor 2)*
+B. Anda periksa bukti pembayaran dari bank itu dan terbitkan tanda terima sementara agar potongan denda hari ini terselamatkan *(skor 4)*
+C. Anda jelaskan sistem sedang migrasi dan minta wajib pajak menunggu di ruang tunggu sampai datanya muncul di sistem *(skor 3)*
+D. Anda catat nama wajib pajak beserta nomor bukti bayarnya dan sampaikan petugas akan menghubunginya setelah migrasi selesai *(skor 1)*
+E. Anda terbitkan tanda terima sementara dari bukti pembayaran bank itu dan catat pembayaran itu dalam buku verifikasi manual *(skor 5)*
 
 **Kunci: E (skor 5).** (1) E adalah kunci karena bukti pembayaran dari bank diperiksa, tanda terima sementara diterbitkan agar potongan denda hari ini terselamatkan, dan pembayaran itu dicatat dalam buku verifikasi manual — warga terbantu hari ini, hak potongannya aman, dan jejaknya bisa dirujuk saat migrasi selesai. Pembeda prosedural dari B: B memeriksa bukti dan menerbitkan tanda terima sementara, tetapi pembayaran itu berhenti tanpa catatan; E mencatatnya dalam buku verifikasi manual, sehingga pembayaran itu terlacak bila sistem mempertanyakannya. (2) Langkah & skor: A=2, B=4, C=3, D=1, E=5. Langkah: periksa bukti pembayaran bank → terbitkan tanda terima sementara → catat dalam buku verifikasi manual. (3) Trik: saat sistem gagal, jawaban 5 poin selalu melayani warga sekarang SEKALIGUS meninggalkan jejak yang bisa dilacak setelah sistem pulih. (4) Jebakan: B terasa cukup karena tanda terima sementara sudah diterbitkan, tapi pembayaran tanpa catatan manual bisa hilang dari jejak saat migrasi selesai.
 **Jebakan:** B terasa cukup karena tanda terima sementara sudah diterbitkan, tapi pembayaran tanpa catatan manual bisa hilang dari jejak saat migrasi selesai.
 
 **3.** Anda bertugas di loket penerimaan peserta didik baru dan pendaftaran ditutup besok siang. Seorang orang tua datang membawa kartu keluarga dan akta kelahiran anaknya, tetapi ejaan nama anak di kedua dokumen itu berbeda satu huruf. Petugas verifikasi dokumen sedang cuti, sementara antrean orang tua lain sudah memanjang di luar loket. Langkah Anda yang paling tepat adalah…
 
-A. Mencatat perbedaan ejaan nama anak itu dalam berita acara, lalu meneruskan berkasnya ke petugas verifikasi dengan lampiran kartu keluarga. *(skor 5)*
-B. Meneruskan berkas anak itu ke petugas verifikasi dengan lampiran kartu keluarga, lalu meminta orang tua menunggu kabar selanjutnya. *(skor 4)*
-C. Meminta orang tua itu memperbaiki ejaan nama di akta kelahiran ke kantor catatan sipil sebelum pendaftaran ditutup besok siang. *(skor 3)*
-D. Mengarahkan orang tua itu kembali besok pagi dengan dokumen yang sudah diperbaiki, lalu melayani orang tua berikutnya dalam antrean. *(skor 2)*
-E. Mencatat nama anak itu dalam daftar antrean verifikasi, lalu menyampaikan bahwa petugas akan menghubunginya setelah dokumen selesai diperiksa. *(skor 1)*
+A. Anda catat selisih ejaan nama anak dalam berita acara dan teruskan berkasnya ke petugas verifikasi dengan lampiran kartu keluarga *(skor 5)*
+B. Anda teruskan berkas anak itu ke petugas verifikasi dengan lampiran kartu keluarga dan minta orang tua menunggu kabar selanjutnya *(skor 4)*
+C. Anda minta orang tua memperbaiki ejaan nama di akta dan arahkan ia ke kantor catatan sipil sebelum pendaftaran ditutup besok siang *(skor 3)*
+D. Anda arahkan orang tua kembali besok pagi dengan dokumen yang sudah diperbaiki dan layani orang tua berikutnya dalam antrean *(skor 2)*
+E. Anda catat nama anak itu dalam daftar antrean verifikasi dan sampaikan petugas akan menghubunginya setelah dokumen selesai diperiksa *(skor 1)*
 
 **Kunci: A (skor 5).** (1) A adalah kunci karena perbedaan ejaan itu dicatat dalam berita acara dan berkas diteruskan ke petugas verifikasi dengan lampiran kartu keluarga — pendaftaran anak itu tetap berjalan, selisih ejaan terdokumentasi, dan keputusan bisa dipertanggungjawabkan. Pembeda prosedural dari B: B meneruskan berkas dengan lampiran yang sama, tetapi perbedaan ejaan itu berhenti tanpa catatan; A mencatatnya dalam berita acara, sehingga selisih itu resmi dan bisa dirujuk saat verifikasi. (2) Langkah & skor: A=5, B=4, C=3, D=2, E=1. Langkah: catat perbedaan ejaan dalam berita acara → teruskan berkas ke petugas verifikasi → lampirkan kartu keluarga. (3) Trik: selisih kecil pada dokumen identitas harus dicatat resmi, bukan dilompati — jawaban 5 poin meneruskan berkas SEKALIGUS mendokumentasikan selisihnya. (4) Jebakan: C terasa tegas karena meminta dokumen diperbaiki, tapi orang tua harus menempuh kantor lain di hari terakhir pendaftaran.
 **Jebakan:** C terasa tegas karena meminta dokumen diperbaiki, tapi orang tua harus menempuh kantor lain di hari terakhir pendaftaran.
 
 **4.** Anda bertugas di loket layanan administrasi dan listrik padam sejak pagi sehingga sistem layanan daring tidak bisa dipakai. Antrean warga sudah panjang dan seorang warga membutuhkan surat keterangan untuk pendaftaran rawat inap keluarganya sore ini. Aturan layanan mengizinkan pelayanan manual saat darurat, tetapi verifikasi sistem tetap wajib dilakukan setelah listrik menyala. Kepala loket sedang rapat di luar gedung dan petugas lain menunggu arahan Anda. Langkah Anda yang paling tepat adalah…
 
-A. Melayani warga itu secara manual dengan surat keterangan tertulis tangan, lalu melanjutkan pelayanan manual untuk antrean berikutnya hingga listrik menyala. *(skor 3)*
-B. Melayani warga itu secara manual dengan surat keterangan tertulis tangan, lalu mencatat pelayanan itu dalam buku layanan manual. *(skor 4)*
-C. Meminta warga itu kembali besok pagi setelah listrik menyala, lalu melanjutkan pelayanan manual untuk warga lain dalam antrean. *(skor 2)*
-D. Melayani warga itu secara manual dengan surat keterangan, lalu mencatat pelayanan itu dalam buku layanan manual untuk diverifikasi setelah listrik menyala. *(skor 5)*
-E. Mencatat kebutuhan surat keterangan warga itu dalam agenda loket, lalu menyampaikan bahwa pelayanan akan dilanjutkan setelah listrik menyala. *(skor 1)*
+A. Anda layani warga itu secara manual dengan surat keterangan tertulis tangan dan lanjutkan pelayanan manual untuk antrean hingga listrik menyala *(skor 3)*
+B. Anda layani warga itu secara manual dengan surat keterangan tertulis tangan dan catat pelayanan manual itu dalam buku layanan manual *(skor 4)*
+C. Anda minta warga itu kembali besok pagi setelah listrik menyala dan lanjutkan pelayanan manual untuk warga lain dalam antrean panjang *(skor 2)*
+D. Anda terbitkan surat keterangan manual bagi warga itu dan catat pelayanan dalam buku layanan manual untuk diverifikasi setelah listrik menyala *(skor 5)*
+E. Anda catat kebutuhan surat keterangan warga itu dalam agenda loket dan sampaikan pelayanan akan dilanjutkan setelah listrik menyala *(skor 1)*
 
 **Kunci: D (skor 5).** (1) D adalah kunci karena warga itu dilayani secara manual dengan surat keterangan, lalu pelayanan itu dicatat dalam buku layanan manual untuk diverifikasi setelah listrik menyala — warga mendapat surat untuk pendaftaran rawat inap sore ini, pelayanan manual itu tercatat, dan verifikasi sistem tetap dilakukan saat listrik menyala. Pembeda prosedural dari B: B melayani warga secara manual dan mencatatnya dalam buku layanan manual, tetapi verifikasi sistem setelah listrik menyala tidak direncanakan; D mencatat pelayanan itu untuk diverifikasi setelah listrik menyala, sehingga surat yang diterbitkan manual tetap sah dan bisa dipertanggungjawabkan. (2) Langkah & skor: A=3, B=4, C=2, D=5, E=1. Langkah: layani warga secara manual → catat pelayanan dalam buku layanan manual → verifikasi dalam sistem setelah listrik menyala. (3) Trik: pelayanan manual saat darurat harus disertai rencana verifikasi sistem — jawaban 5 poin melayani SEKALIGUS mencatat dan merencanakan verifikasinya. (4) Jebakan: B terasa lengkap karena pelayanan manual sudah dicatat, tapi catatan yang tidak diverifikasi ke sistem bisa membuat surat itu tidak tercatat resmi.
 **Jebakan:** B terasa lengkap karena pelayanan manual sudah dicatat, tapi catatan yang tidak diverifikasi ke sistem bisa membuat surat itu tidak tercatat resmi.
 
 **5.** Anda bertugas di loket pencatatan sipil dan seorang warga datang meminta salinan akta kelahiran untuk keperluan pendaftaran sekolah anaknya besok. Arsip asli di ruang penyimpanan basah terkena rembesan hujan semalam, dan petugas arsip sedang mengeringkan berkas-berkas itu satu per satu. Antrean warga di belakangnya sudah panjang, sementara salinan itu dibutuhkan paling lambat besok pagi. Langkah Anda yang paling tepat adalah…
 
-A. Memeriksa salinan cadangan akta itu di sistem digital, lalu mencetaknya untuk warga itu agar keperluannya besok pagi terpenuhi. *(skor 4)*
-B. Mencetak salinan cadangan akta itu dari sistem digital setelah petugas arsip mengonfirmasi kesesuaiannya, lalu mencatat penerbitannya dalam buku layanan. *(skor 5)*
-C. Menjelaskan kepada warga itu bahwa arsip sedang dikeringkan, lalu memintanya menunggu sampai berkas aslinya bisa dibaca kembali. *(skor 3)*
-D. Mengarahkan warga itu kembali besok pagi setelah arsip selesai dikeringkan dan berkas aslinya bisa dibaca, lalu melayani antrean berikutnya. *(skor 2)*
-E. Mencatat nama warga itu beserta keperluan salinan aktanya, lalu menyampaikan bahwa petugas akan menghubunginya setelah arsip selesai dikeringkan sepenuhnya. *(skor 1)*
+A. Anda periksa salinan cadangan akta itu di sistem digital dan cetak salinannya untuk warga itu agar keperluannya besok pagi terpenuhi *(skor 4)*
+B. Anda cetak salinan cadangan akta dari sistem digital setelah petugas arsip mengonfirmasinya dan catat penerbitannya dalam buku layanan *(skor 5)*
+C. Anda jelaskan arsip basah di ruang penyimpanan sedang dikeringkan dan minta warga menunggu sampai berkas aslinya bisa dibaca kembali *(skor 3)*
+D. Anda arahkan warga kembali besok pagi setelah arsip selesai dikeringkan dan layani antrean berikutnya hingga berkas aslinya bisa dibaca *(skor 2)*
+E. Anda catat nama warga itu beserta keperluan salinan aktanya dan sampaikan petugas akan menghubunginya setelah arsip selesai dikeringkan *(skor 1)*
 
 **Kunci: B (skor 5).** (1) B adalah kunci karena salinan cadangan dicetak dari sistem digital setelah petugas arsip mengonfirmasi kesesuaiannya, lalu penerbitannya dicatat dalam buku layanan — warga mendapat salinan untuk besok pagi, keaslian salinan terverifikasi, dan penerbitannya terlacak. Pembeda prosedural dari A: A memeriksa salinan digital dan langsung mencetaknya, tetapi kesesuaian dengan arsip asli belum dikonfirmasi dan penerbitan itu berhenti tanpa catatan; B mengonfirmasi ke petugas arsip dan mencatatnya, sehingga salinan itu sah dan bisa dipertanggungjawabkan. (2) Langkah & skor: A=4, B=5, C=3, D=2, E=1. Langkah: periksa salinan cadangan digital → minta konfirmasi kesesuaian ke petugas arsip → cetak dan catat penerbitannya. (3) Trik: salinan cadangan digital tetap butuh konfirmasi dari pemegang arsip asli — jawaban 5 poin mencetak salinan SEKALIGUS memverifikasi dan mencatatnya. (4) Jebakan: A terasa cepat karena salinan langsung dicetak, tapi salinan yang belum dikonfirmasi kesesuaiannya bisa ditolak pihak sekolah.
 **Jebakan:** A terasa cepat karena salinan langsung dicetak, tapi salinan yang belum dikonfirmasi kesesuaiannya bisa ditolak pihak sekolah.
 
 **6.** Anda menjadi koordinator pertukaran data antarinstansi di unit Anda. Sebuah instansi mitra meminta rekap data program tahun berjalan untuk bahan rapat pimpinan mereka lusa, tetapi kepala unit Anda sedang dinas luar hingga besok malam dan data itu berstatus terbatas. Aturan internal mewajibkan persetujuan tertulis kepala unit sebelum data terbatas dibagikan ke pihak luar. Langkah Anda yang paling tepat adalah…
 
-A. Menyiapkan rekap data program itu dalam format ringkas, lalu menyerahkannya kepada instansi mitra agar rapat pimpinan mereka tetap berjalan. *(skor 3)*
-B. Menghubungi kepala unit melalui telepon untuk meminta persetujuan berbagi data, lalu menyiapkan rekap data itu agar siap dikirim besok pagi. *(skor 4)*
-C. Meminta instansi mitra mengajukan surat permohonan resmi, lalu menyampaikan bahwa data baru bisa dibagikan setelah surat itu diterima. *(skor 2)*
-D. Menghubungi kepala unit melalui telepon untuk persetujuan berbagi data, lalu mencatat persetujuan itu dan mengabari instansi mitra jadwal pengirimannya. *(skor 5)*
-E. Mencatat permintaan data instansi mitra itu dalam agenda unit, lalu menyampaikan bahwa petugas akan menghubunginya setelah kepala unit kembali besok malam. *(skor 1)*
+A. Anda siapkan rekap data program itu dalam format ringkas dan serahkan kepada instansi mitra agar agenda pimpinan mereka tetap berjalan *(skor 3)*
+B. Anda telepon kepala unit untuk meminta persetujuan berbagi data dan siapkan rekap data itu agar siap dikirim kepada mitra besok pagi *(skor 4)*
+C. Anda minta instansi mitra mengajukan surat permohonan resmi kepada unit Anda dan sampaikan data baru bisa dibagikan setelah surat itu diterima *(skor 2)*
+D. Anda hubungi kepala unit melalui telepon untuk persetujuan berbagi data dan kabari mitra jadwal pengirimannya setelah persetujuan itu tercatat *(skor 5)*
+E. Anda catat permintaan data instansi mitra itu dalam agenda unit dan sampaikan petugas akan menghubunginya setelah kepala unit kembali besok malam *(skor 1)*
 
 **Kunci: D (skor 5).** (1) D adalah kunci karena persetujuan berbagi data diminta ke kepala unit melalui telepon, persetujuan itu dicatat, dan instansi mitra dikabari jadwal pengirimannya — data terbatas dibagikan dengan izin, keputusan tercatat, dan mitra tahu kapan data itu tiba. Pembeda prosedural dari B: B menghubungi kepala unit dan menyiapkan rekap, tetapi persetujuan lisan itu berhenti tanpa catatan dan mitra dibiarkan menunggu tanpa kabar; D mencatat persetujuan itu dan mengabari jadwalnya, sehingga pembagian data itu sah dan terlacak. (2) Langkah & skor: A=3, B=4, C=2, D=5, E=1. Langkah: hubungi kepala unit → minta persetujuan berbagi data → catat persetujuan → kabari mitra jadwal pengiriman. (3) Trik: data terbatas hanya boleh dibagikan dengan izin tercatat — jawaban 5 poin meminta izin SEKALIGUS mencatatnya dan menutup lingkaran komunikasi dengan mitra. (4) Jebakan: B terasa sigap karena rekap disiapkan, tapi izin lisan tanpa catatan dan mitra tanpa kabar jadwal bisa membuat data itu tertahan.
 **Jebakan:** B terasa sigap karena rekap disiapkan, tapi izin lisan tanpa catatan dan mitra tanpa kabar jadwal bisa membuat data itu tertahan.
 
 **7.** Anda menjadi ketua panitia bersama sebuah kegiatan lintas unit yang akan digelar lusa di aula utama. Unit mitra tiba-tiba memindahkan kegiatan itu ke aula lain karena aula utama dipakai rapat pimpinan, padahal undangan sudah tersebar ke ratusan peserta. Kepala unit mitra sulit dihubungi sore ini, sementara peserta mulai bertanya soal perubahan tempat itu. Langkah Anda yang paling tepat adalah…
 
-A. Mengonfirmasi pemindahan aula itu ke unit mitra secara tertulis, lalu mengabari seluruh peserta perubahan tempat melalui kanal resmi kegiatan. *(skor 5)*
-B. Menghubungi unit mitra melalui telepon untuk memastikan pemindahan aula itu, lalu mengabari peserta perubahan tempat melalui kanal resmi kegiatan. *(skor 4)*
-C. Mengabari peserta perubahan tempat kegiatan itu melalui kanal resmi, lalu meminta mereka datang lebih awal untuk penyesuaian. *(skor 3)*
-D. Meminta unit mitra mengabari sendiri perubahan tempat itu kepada peserta, lalu melanjutkan persiapan kegiatan di aula yang baru. *(skor 2)*
-E. Mencatat perubahan tempat kegiatan itu dalam agenda panitia, lalu menyampaikan bahwa panitia akan mengabari peserta setelah unit mitra terhubungi. *(skor 1)*
+A. Anda konfirmasi pemindahan aula itu ke unit mitra secara tertulis dan kabari seluruh peserta perubahan tempat melalui kanal resmi kegiatan *(skor 5)*
+B. Anda hubungi unit mitra melalui telepon untuk memastikan pemindahan aula itu dan kabari peserta perubahan tempat melalui kanal resmi kegiatan *(skor 4)*
+C. Anda kabari peserta perubahan tempat kegiatan itu melalui kanal resmi kegiatan dan minta mereka datang lebih awal untuk penyesuaian *(skor 3)*
+D. Anda minta unit mitra mengabari sendiri perubahan tempat itu kepada peserta dan segera lanjutkan persiapan kegiatan di aula yang baru *(skor 2)*
+E. Anda catat perubahan tempat kegiatan itu dalam agenda panitia dan sampaikan panitia akan mengabari peserta setelah unit mitra terhubungi *(skor 1)*
 
 **Kunci: A (skor 5).** (1) A adalah kunci karena pemindahan aula itu dikonfirmasi ke unit mitra secara tertulis, lalu seluruh peserta dikabari perubahan tempat melalui kanal resmi — perubahan itu sah, peserta mendapat kabar dari sumber resmi, dan jejak konfirmasinya tersimpan. Pembeda prosedural dari B: B memastikan pemindahan melalui telepon dan mengabari peserta, tetapi konfirmasi lisan itu berhenti tanpa jejak tertulis; A mengonfirmasinya secara tertulis, sehingga perubahan tempat itu resmi dan bisa dirujuk bila dipersoalkan. (2) Langkah & skor: A=5, B=4, C=3, D=2, E=1. Langkah: konfirmasi pemindahan ke mitra secara tertulis → kabari peserta melalui kanal resmi. (3) Trik: perubahan mendadak dari mitra harus dikonfirmasi tertulis sebelum diumumkan — jawaban 5 poin mengesahkan perubahan SEKALIGUS mengabari peserta dari kanal resmi. (4) Jebakan: B terasa cepat karena peserta langsung dikabari, tapi perubahan yang hanya dikonfirmasi lisan bisa dibantah mitra di hari kegiatan.
 **Jebakan:** B terasa cepat karena peserta langsung dikabari, tapi perubahan yang hanya dikonfirmasi lisan bisa dibantah mitra di hari kegiatan.
 
 **8.** Anda menjadi pendamping bagi pegawai baru dari unit lain yang sedang mempelajari sistem kerja unit Anda. Pegawai itu sering datang langsung kepada Anda untuk meminta keputusan atas pekerjaannya, padahal atasannya sendiri yang seharusnya menyetujui. Atasan pegawai itu mulai mempertanyakan alur kerja tersebut, sementara pegawai baru itu tampak sungkan bertanya kepada atasannya. Langkah Anda yang paling tepat adalah…
 
-A. Membantu pegawai baru itu menyelesaikan pekerjaannya hari ini, lalu mengingatkannya agar lain kali bertanya dulu kepada atasannya. *(skor 3)*
-B. Mengarahkan pegawai baru itu menyampaikan pekerjaannya kepada atasannya, lalu menawarkan diri mendampingi saat ia berkonsultasi dengan atasannya. *(skor 4)*
-C. Meminta pegawai baru itu kembali kepada atasannya untuk setiap keputusan, lalu melanjutkan pendampingan pada hal teknis saja. *(skor 2)*
-D. Mencatat pertanyaan pegawai baru itu untuk dibahas pada evaluasi pendampingan, lalu menyampaikan bahwa Anda akan menghubunginya bila ada waktu. *(skor 1)*
-E. Berdiskusi dengan atasan pegawai itu untuk menyepakati alur konsultasi, lalu mendampingi pegawai baru itu sesuai alur yang disepakati. *(skor 5)*
+A. Anda bantu pegawai baru itu menyelesaikan pekerjaannya hari ini dan ingatkan ia agar bertanya dulu kepada atasannya sendiri lain kali *(skor 3)*
+B. Anda arahkan pegawai baru itu menyampaikan pekerjaannya kepada atasannya dan tawarkan diri mendampingi saat ia berkonsultasi dengan atasannya *(skor 4)*
+C. Anda minta pegawai baru itu kembali kepada atasannya untuk setiap keputusan kerja dan lanjutkan pendampingan pada hal teknis saja *(skor 2)*
+D. Anda catat pertanyaan pegawai baru itu untuk dibahas pada evaluasi pendampingan dan sampaikan Anda akan menghubunginya bila ada waktu *(skor 1)*
+E. Anda diskusikan alur konsultasi dengan atasan pegawai itu hingga disepakati dan dampingi pegawai baru itu sesuai alur yang disepakati *(skor 5)*
 
 **Kunci: E (skor 5).** (1) E adalah kunci karena alur konsultasi disepakati bersama atasan pegawai itu, lalu pendampingan berjalan sesuai alur tersebut — pegawai baru mendapat arahan yang jelas, atasan tetap memegang kendali, dan pola lompat jalur berhenti. Pembeda prosedural dari B: B mengarahkan pegawai itu ke atasannya dan menawarkan pendampingan, tetapi atasan belum diajak menyepakati alur; E berdiskusi dulu dengan atasan untuk menyepakati alurnya, sehingga pendampingan itu resmi dan berkelanjutan. (2) Langkah & skor: A=3, B=4, C=2, D=1, E=5. Langkah: diskusi dengan atasan pegawai → sepakati alur konsultasi → dampingi pegawai sesuai alur. (3) Trik: pegawai baru yang melompati atasan adalah soal alur, bukan soal kemauan — jawaban 5 poin menyepakati alurnya dengan atasan SEKALIGUS mendampingi pegawai di dalam alur itu. (4) Jebakan: A terasa membantu karena pekerjaan langsung selesai, tapi membantu di luar alur justru mengukuhkan kebiasaan melompati atasan.
 **Jebakan:** A terasa membantu karena pekerjaan langsung selesai, tapi membantu di luar alur justru mengukuhkan kebiasaan melompati atasan.
 
 **9.** Anda menjadi penghubung antara unit program dan unit keuangan untuk sebuah kegiatan bersama yang anggarannya harus cair minggu ini. Unit keuangan menolak mencairkan karena kode anggaran yang diajukan unit program dinilai keliru, sementara unit program bersikeras kodenya sudah benar. Kedua unit saling menyalahkan, dan pimpinan meminta kegiatan itu tetap berjalan sesuai jadwal. Langkah Anda yang paling tepat adalah…
 
-A. Mempertemukan perwakilan kedua unit untuk menelusuri kode anggaran itu bersama, lalu menyusun kesepakatan tertulis tentang kode yang dipakai. *(skor 4)*
-B. Memverifikasi kode anggaran itu pada nomenklatur resmi bersama petugas anggaran, lalu mencatat kesepakatan kedua unit dalam berita acara. *(skor 5)*
-C. Meminta unit program mengajukan ulang kode anggaran yang baru, lalu menyampaikan kepada unit keuangan agar pencairan segera diproses. *(skor 3)*
-D. Meminta unit keuangan mencairkan anggaran itu dulu dengan kode yang ada, lalu memperbaiki kode anggaran setelah kegiatan selesai. *(skor 2)*
-E. Mencatat perselisihan kode anggaran itu dalam laporan kegiatan, lalu menyampaikan bahwa pimpinan akan memutuskan kode yang dipakai. *(skor 1)*
+A. Anda pertemukan perwakilan kedua unit untuk menelusuri kode anggaran itu bersama dan susun kesepakatan tertulis tentang kode yang dipakai *(skor 4)*
+B. Anda verifikasi kode anggaran itu pada nomenklatur resmi bersama petugas anggaran dan catat kesepakatan kedua unit dalam berita acara *(skor 5)*
+C. Anda minta unit program mengajukan ulang kode anggaran yang baru dan sampaikan kepada unit keuangan agar pencairan segera diproses *(skor 3)*
+D. Anda minta unit keuangan mencairkan anggaran itu dulu dengan kode yang ada dan perbaiki kode anggarannya setelah kegiatan selesai *(skor 2)*
+E. Anda catat perselisihan kode anggaran itu dalam laporan kegiatan dan sampaikan pimpinan yang akan memutuskan kode yang dipakai *(skor 1)*
 
 **Kunci: B (skor 5).** (1) B adalah kunci karena kode anggaran itu diverifikasi pada nomenklatur resmi bersama petugas anggaran, lalu kesepakatan kedua unit dicatat dalam berita acara — perselisihan diselesaikan berdasarkan aturan yang sah, bukan berdasarkan siapa yang bersikeras, dan keputusannya terdokumentasi. Pembeda prosedural dari A: A mempertemukan kedua unit dan menyusun kesepakatan tertulis, tetapi kode yang disepakati belum diverifikasi kebenarannya; B memverifikasi dulu pada nomenklatur resmi, sehingga kesepakatan itu benar secara aturan dan bisa dipertanggungjawabkan. (2) Langkah & skor: A=4, B=5, C=3, D=2, E=1. Langkah: verifikasi kode pada nomenklatur resmi → ajak kedua unit menyepakati hasilnya → catat dalam berita acara. (3) Trik: perselisihan antardua unit soal aturan diselesaikan dengan merujuk sumber aturan yang sah — jawaban 5 poin memverifikasi dulu SEKALIGUS mencatat kesepakatannya. (4) Jebakan: A terasa damai karena kedua unit dipertemukan, tapi kesepakatan tanpa verifikasi bisa mengesahkan kode yang keliru.
 **Jebakan:** A terasa damai karena kedua unit dipertemukan, tapi kesepakatan tanpa verifikasi bisa mengesahkan kode yang keliru.
 
 **10.** Anda menyimpan laporan evaluasi program unit Anda di ruang berbagi berkas internal yang aksesnya terbatas. Seorang rekan dari divisi lain meminta laporan itu karena ia harus menyusun bahan pengarahan menteri dalam dua jam, tetapi laporan itu memuat data mitra yang masih berstatus terbatas. Atasan Anda sedang rapat dan belum bisa dihubungi, sementara rekan itu menunggu di depan ruangan Anda. Langkah Anda yang paling tepat adalah…
 
-A. Meminta rekan itu mengajukan permohonan akses resmi kepada atasan Anda, lalu melanjutkan pekerjaan Anda sambil menunggu persetujuan itu. *(skor 3)*
-B. Menyiapkan ringkasan laporan itu dengan data terbatas yang disamarkan, lalu menyerahkannya kepada rekan itu untuk bahan pengarahannya. *(skor 4)*
-C. Menyiapkan ringkasan laporan dengan data terbatas yang disamarkan, lalu mencatat penyerahannya dan mengabari atasan setelah rapat selesai. *(skor 5)*
-D. Menyerahkan laporan lengkap itu kepada rekan itu dan mengingatkannya untuk menjaga kerahasiaan data terbatas di dalamnya. *(skor 2)*
-E. Mencatat permintaan laporan rekan itu dalam agenda unit, lalu menyampaikan bahwa Anda akan menghubunginya setelah atasan Anda selesai rapat. *(skor 1)*
+A. Anda minta rekan itu mengajukan permohonan akses resmi kepada atasan Anda dan lanjutkan pekerjaan Anda menunggu persetujuan itu *(skor 3)*
+B. Anda siapkan ringkasan laporan itu dengan data terbatas yang disamarkan dan serahkan kepada rekan itu untuk bahan pengarahan menterinya *(skor 4)*
+C. Anda susun ringkasan laporan dengan data terbatas disamarkan dan catat penyerahannya agar atasan mengetahuinya setelah bisa dihubungi *(skor 5)*
+D. Anda serahkan laporan lengkap itu kepada rekan itu dan ingatkan ia menjaga kerahasiaan data terbatas yang ada di dalamnya *(skor 2)*
+E. Anda catat permintaan laporan rekan itu dalam agenda unit dan sampaikan Anda akan menghubunginya setelah atasan dapat dihubungi *(skor 1)*
 
 **Kunci: C (skor 5).** (1) C adalah kunci karena ringkasan laporan disiapkan dengan data terbatas yang disamarkan, penyerahannya dicatat, dan atasan dikabari setelah rapat selesai — rekan mendapat bahan pengarahan tepat waktu, data terbatas terlindungi, dan penyerahan itu terlacak. Pembeda prosedural dari B: B menyiapkan ringkasan yang disamarkan, tetapi penyerahan itu berhenti tanpa catatan dan atasan tidak dikabari; C mencatat penyerahannya dan mengabari atasan, sehingga pembagian data itu sah dan bisa dipertanggungjawabkan. (2) Langkah & skor: A=3, B=4, C=5, D=2, E=1. Langkah: siapkan ringkasan dengan data disamarkan → serahkan ke rekan → catat penyerahan → kabari atasan setelah rapat. (3) Trik: data terbatas boleh dibagikan dalam bentuk ringkasan yang disamarkan — jawaban 5 poin melindungi datanya SEKALIGUS mencatat penyerahan dan mengabari atasan. (4) Jebakan: D terasa cepat karena laporan lengkap langsung diserahkan, tapi data terbatas yang diserahkan utuh hanya dengan pesan lisan bisa bocor ke pihak lain.
 **Jebakan:** D terasa cepat karena laporan lengkap langsung diserahkan, tapi data terbatas yang diserahkan utuh hanya dengan pesan lisan bisa bocor ke pihak lain.
 
 **11.** Anda memimpin tim yang harus menyelesaikan laporan tahunan sebelum akhir pekan ini. Seorang anggota tim meminta izin dua hari untuk menghadiri upacara adat keluarga besarnya di kampung halaman, tetapi bagian yang ia kerjakan belum selesai dan tidak ada anggota lain yang menguasai bagian itu. Anggota tim lain sudah bekerja lembur tiga hari terakhir, sementara tenggat laporan itu tidak bisa diundur. Langkah Anda yang paling tepat adalah…
 
-A. Memberi izin kepada anggota tim itu untuk menghadiri upacara adatnya, lalu meminta anggota lain menyelesaikan bagiannya yang belum selesai sebelum tenggat. *(skor 3)*
-B. Memberi izin kepada anggota tim itu, lalu menyusun pembagian tugas sementara agar bagiannya dikerjakan bergiliran oleh anggota lain. *(skor 4)*
-C. Menolak izin anggota tim itu karena tenggat laporan tidak bisa diundur, lalu memintanya menghadiri upacara adat setelah laporan selesai. *(skor 2)*
-D. Mencatat permohonan izin anggota tim itu dalam agenda tim, lalu menyampaikan bahwa pimpinan akan memutuskan izin itu besok pagi. *(skor 1)*
-E. Memberi izin kepada anggota tim itu setelah ia menyerahkan catatan serah terima, lalu menyusun pembagian tugas sementara yang disepakati tim. *(skor 5)*
+A. Anda beri izin kepada anggota tim itu untuk menghadiri upacara adatnya dan minta anggota lain menyelesaikan bagiannya sebelum tenggat *(skor 3)*
+B. Anda beri izin kepada anggota tim itu dan susun pembagian tugas sementara agar bagiannya dapat dikerjakan bergiliran oleh anggota lain *(skor 4)*
+C. Anda tolak izin anggota tim itu karena tenggat laporan tidak bisa diundur dan minta ia menghadiri upacara adat setelah laporan selesai *(skor 2)*
+D. Anda catat permohonan izin anggota tim itu dalam agenda tim dan sampaikan pimpinan yang akan memutuskan izin itu besok pagi *(skor 1)*
+E. Anda setujui izin anggota tim itu setelah ia menyerahkan catatan serah terima dan susun pembagian tugas sementara yang disepakati tim *(skor 5)*
 
 **Kunci: E (skor 5).** (1) E adalah kunci karena izin diberikan setelah anggota itu menyerahkan catatan serah terima, lalu pembagian tugas sementara disusun atas kesepakatan tim — upacara adat dihormati, laporan tetap berjalan, dan serah terima itu terdokumentasi. Pembeda prosedural dari B: B memberi izin dan menyusun pembagian tugas sementara, tetapi serah terima itu berhenti sebagai kesepakatan lisan tanpa catatan; E meminta catatan serah terima dulu dan menyusun pembagian atas kesepakatan tim, sehingga liputan tugas itu sah dan terlacak. (2) Langkah & skor: A=3, B=4, C=2, D=1, E=5. Langkah: minta catatan serah terima → beri izin → susun pembagian tugas sementara yang disepakati tim. (3) Trik: izin untuk kewajiban adat harus dibarengi serah terima tertulis — jawaban 5 poin menghormati adat SEKALIGUS mengamankan tenggat dengan jejak yang jelas. (4) Jebakan: A terasa toleran karena izin langsung diberikan, tapi melempar bagian yang belum selesai ke rekan yang sudah lembur tiga hari.
 **Jebakan:** A terasa toleran karena izin langsung diberikan, tapi melempar bagian yang belum selesai ke rekan yang sudah lembur tiga hari.
 
 **12.** Anda menjadi petugas kecamatan dan seorang tokoh masyarakat mengajukan izin menutup jalan utama selama dua jam pada hari Sabtu untuk prosesi pengantin adat. Jalan itu merupakan akses utama menuju pasar dan para pedagang keberatan karena khawatir dagangannya sepi, sementara tokoh masyarakat itu sudah mengundang warga dari desa tetangga. Aturan perizinan mengizinkan penutupan jalan sementara dengan pengaturan lalu lintas dan pemberitahuan kepada warga. Langkah Anda yang paling tepat adalah…
 
-A. Memberi izin penutupan jalan itu selama dua jam, lalu mengatur pengalihan lalu lintas bersama petugas lalu lintas untuk menjaga akses pasar. *(skor 4)*
-B. Memberi izin penutupan jalan itu selama dua jam, lalu mengatur pengalihan lalu lintas dan mengumumkannya kepada warga secara tertulis. *(skor 5)*
-C. Memberi izin penutupan jalan itu selama dua jam, lalu meminta tokoh masyarakat itu mengabari warga dan pedagang pasar sendiri. *(skor 3)*
-D. Menolak izin penutupan jalan itu karena akses pasar terganggu, lalu meminta tokoh masyarakat itu memindahkan prosesi ke lapangan desa. *(skor 2)*
-E. Mencatat permohonan izin tokoh masyarakat itu dalam agenda kecamatan, lalu menyampaikan bahwa pimpinan akan memutuskan izin itu setelah hari Sabtu. *(skor 1)*
+A. Anda beri izin penutupan jalan selama dua jam dan atur pengalihan arus kendaraan bersama petugas demi menjaga akses pasar tetap terbuka *(skor 4)*
+B. Anda izinkan penutupan jalan selama dua jam dan atur pengalihan arus kendaraan beserta pengumuman tertulis kepada warga sebelum hari Sabtu *(skor 5)*
+C. Anda beri izin penutupan jalan selama dua jam dan minta tokoh masyarakat itu mengabari warga beserta para pedagang pasar sendiri *(skor 3)*
+D. Anda tolak izin penutupan jalan itu karena akses pasar terganggu dan minta tokoh masyarakat itu memindahkan prosesi ke lapangan desa *(skor 2)*
+E. Anda catat permohonan izin tokoh masyarakat itu dalam agenda kecamatan dan sampaikan pimpinan yang akan memutuskan izin itu setelah hari Sabtu *(skor 1)*
 
 **Kunci: B (skor 5).** (1) B adalah kunci karena izin penutupan jalan itu diberikan selama dua jam, lalu pengalihan lalu lintas diatur dan diumumkan kepada warga secara tertulis — prosesi adat bisa berjalan, akses pasar tetap terjaga lewat pengalihan, dan warga serta pedagang mendapat kabar resmi sebelum hari Sabtu. Pembeda prosedural dari A: A memberi izin dan mengatur pengalihan lalu lintas bersama petugas, tetapi penutupan jalan itu tidak diumumkan kepada warga; B mengumumkannya kepada warga secara tertulis, sehingga pedagang dan warga bisa mengatur kegiatannya dan tidak dirugikan mendadak. (2) Langkah & skor: A=4, B=5, C=3, D=2, E=1. Langkah: beri izin penutupan selama dua jam → atur pengalihan lalu lintas → umumkan penutupan kepada warga secara tertulis. (3) Trik: penutupan jalan untuk acara adat harus disertai pengumuman tertulis — jawaban 5 poin mengizinkan SEKALIGUS mengatur pengalihan dan mengumumkannya. (4) Jebakan: A terasa cukup karena pengalihan lalu lintas sudah diatur, tapi warga dan pedagang yang tidak dikabari tetap dirugikan saat jalan ditutup mendadak.
 **Jebakan:** A terasa cukup karena pengalihan lalu lintas sudah diatur, tapi warga dan pedagang yang tidak dikabari tetap dirugikan saat jalan ditutup mendadak.
 
 **13.** Anda menyusun jadwal piket akhir tahun di unit Anda dan dua pegawai mengajukan cuti pada tanggal yang sama untuk merayakan hari raya agama mereka yang berbeda. Aturan kepegawaian menyatakan hak cuti hari raya berlaku setara bagi semua pegawai sesuai agamanya masing-masing, tetapi jadwal piket harus tetap terisi agar layanan tidak berhenti. Kedua pegawai itu bersikeras tanggal tersebut penting bagi mereka, sementara draf jadwal harus diserahkan besok pagi. Langkah Anda yang paling tepat adalah…
 
-A. Memberi cuti kepada kedua pegawai itu pada tanggal tersebut, lalu mengatur jadwal piket pengganti dari pegawai lain yang bersedia bertugas. *(skor 4)*
-B. Meminta kedua pegawai itu bergantian mengambil cuti pada tanggal tersebut, lalu menyusun jadwal piket berdasarkan kesepakatan mereka berdua. *(skor 3)*
-C. Menyetujui cuti salah satu pegawai itu berdasarkan masa kerja yang lebih lama, lalu meminta pegawai lainnya mengambil cuti di hari berbeda. *(skor 2)*
-D. Memberi cuti kepada kedua pegawai itu pada tanggal tersebut, lalu mencatat jadwal piket pengganti yang disepakati bersama dalam draf jadwal. *(skor 5)*
-E. Membiarkan kedua pegawai itu menyelesaikan sendiri pembagian cuti mereka, lalu menyampaikan bahwa jadwal piket akan disusun setelah mereka sepakat. *(skor 1)*
+A. Anda beri cuti kepada kedua pegawai itu pada tanggal tersebut dan atur jadwal piket pengganti dari pegawai lain yang bersedia bertugas *(skor 4)*
+B. Anda minta kedua pegawai itu bergantian mengambil cuti pada tanggal tersebut dan susun jadwal piket berdasarkan kesepakatan mereka berdua *(skor 3)*
+C. Anda setujui cuti salah satu pegawai berdasarkan masa kerja yang lebih lama dan minta pegawai lainnya mengambil cuti di hari berbeda *(skor 2)*
+D. Anda setujui cuti kedua pegawai itu pada tanggal tersebut dan catat jadwal piket pengganti yang disepakati bersama dalam draf jadwal *(skor 5)*
+E. Anda biarkan kedua pegawai itu menyelesaikan sendiri pembagian cuti mereka dan sampaikan jadwal piket akan disusun setelah mereka sepakat *(skor 1)*
 
 **Kunci: D (skor 5).** (1) D adalah kunci karena cuti diberikan kepada kedua pegawai itu pada tanggal tersebut, lalu jadwal piket pengganti yang disepakati bersama dicatat dalam draf jadwal — hak hari raya kedua pegawai dihormati setara, layanan tetap terisi, dan kesepakatan itu terdokumentasi. Pembeda prosedural dari A: A memberi cuti dan mengatur jadwal piket pengganti, tetapi pengaturan itu berhenti sebagai kesepakatan lisan; D mencatat jadwal pengganti yang disepakati dalam draf jadwal, sehingga liputan layanan itu mengikat dan bisa dirujuk. (2) Langkah & skor: A=4, B=3, C=2, D=5, E=1. Langkah: beri cuti kepada kedua pegawai → susun jadwal piket pengganti yang disepakati → catat dalam draf jadwal. (3) Trik: hak cuti hari raya yang setara tidak boleh dikorbankan demi jadwal — jawaban 5 poin memberi haknya SEKALIGUS mencatat liputan layanannya. (4) Jebakan: C terasa adil karena memakai masa kerja sebagai penentu, tapi hak hari raya yang setara tidak boleh diputuskan berdasarkan senioritas.
 **Jebakan:** C terasa adil karena memakai masa kerja sebagai penentu, tapi hak hari raya yang setara tidak boleh diputuskan berdasarkan senioritas.
 
 **14.** Anda menjadi anggota tim penyusun kampanye layanan publik yang akan diluncurkan besok pagi. Draf poster kampanye itu memakai gambar yang menurut tokoh masyarakat setempat menyinggung adat mereka, tetapi tim desain bersikeras gambar itu hanya hiasan dan tenggat cetak tinggal satu malam. Pimpinan meminta kampanye tetap diluncurkan sesuai jadwal, sementara tokoh masyarakat itu menunggu tanggapan Anda sore ini. Langkah Anda yang paling tepat adalah…
 
-A. Menghentikan pencetakan untuk berdiskusi dengan tokoh masyarakat soal penggantian gambarnya, lalu mencatat kesepakatan perubahan itu secara tertulis. *(skor 5)*
-B. Menghentikan pencetakan poster itu untuk berdiskusi dengan tokoh masyarakat soal penggantian gambarnya, lalu mencetak ulang poster dengan gambar pengganti. *(skor 4)*
-C. Melanjutkan pencetakan poster itu dengan gambar yang sama, lalu mengabari tokoh masyarakat bahwa kampanye tetap diluncurkan besok pagi. *(skor 3)*
-D. Meminta tim desain mengganti gambar poster itu sendiri, lalu meluncurkan kampanye besok pagi dengan poster yang sudah diganti. *(skor 2)*
-E. Mencatat keberatan tokoh masyarakat itu dalam agenda kampanye, lalu menyampaikan bahwa pimpinan akan memutuskan gambar poster itu besok pagi. *(skor 1)*
+A. Anda hentikan pencetakan untuk berdiskusi dengan tokoh masyarakat soal penggantian gambarnya dan catat kesepakatan perubahan secara tertulis *(skor 5)*
+B. Anda hentikan pencetakan poster itu untuk berdiskusi dengan tokoh masyarakat soal penggantian gambarnya dan cetak ulang dengan gambar pengganti *(skor 4)*
+C. Anda lanjutkan pencetakan poster itu dengan gambar yang sama dan kabari tokoh masyarakat itu bahwa kampanye tetap diluncurkan besok pagi *(skor 3)*
+D. Anda minta tim desain mengganti gambar poster itu sendiri dan luncurkan kampanye besok pagi dengan poster baru yang sudah diganti *(skor 2)*
+E. Anda catat keberatan tokoh masyarakat itu dalam agenda kampanye dan sampaikan pimpinan akan memutuskan gambar poster itu besok pagi *(skor 1)*
 
 **Kunci: A (skor 5).** (1) A adalah kunci karena pencetakan poster dihentikan untuk berdiskusi dengan tokoh masyarakat soal penggantian gambarnya, lalu kesepakatan perubahan itu dicatat secara tertulis — kampanye menghormati adat setempat, gambar pengganti disepakati bersama, dan kesepakatan itu mengikat. Pembeda prosedural dari B: B menghentikan pencetakan, berdiskusi, dan mencetak ulang dengan gambar pengganti, tetapi kesepakatan itu berhenti sebagai obrolan; A mencatat kesepakatan perubahan itu secara tertulis, sehingga gambar pengganti itu resmi dan bisa dirujuk. (2) Langkah & skor: A=5, B=4, C=3, D=2, E=1. Langkah: hentikan pencetakan → diskusi dengan tokoh masyarakat soal penggantian gambar → catat kesepakatan secara tertulis. (3) Trik: gambar kampanye yang menyinggung adat harus diganti atas kesepakatan dengan pemuka adat — jawaban 5 poin menghormati adat SEKALIGUS mencatat kesepakatannya. (4) Jebakan: B terasa tuntas karena poster dicetak ulang dengan gambar pengganti, tapi penggantian tanpa catatan kesepakatan bisa digugat tokoh masyarakat.
 **Jebakan:** B terasa tuntas karena poster dicetak ulang dengan gambar pengganti, tapi penggantian tanpa catatan kesepakatan bisa digugat tokoh masyarakat.
 
 **15.** Anda menjadi penanggung jawab fasilitas umum di kelurahan dan jembatan penyeberangan kecil di lingkungan itu rusak setelah hujan deras. Warga setempat menawarkan diri memperbaikinya secara gotong royong akhir pekan ini, tetapi standar keselamatan mewajibkan perbaikan oleh kontraktor bersertifikat dan anggaran perbaikan baru cair bulan depan. Warga sudah mengumpulkan bahan bangunan, sementara jembatan itu menjadi akses utama anak-anak ke sekolah. Langkah Anda yang paling tepat adalah…
 
-A. Mengizinkan warga memperbaiki jembatan itu secara gotong royong dengan pengawasan petugas teknis, lalu mengusulkan perbaikan resmi oleh kontraktor bersertifikat bulan depan. *(skor 4)*
-B. Meminta warga menunggu perbaikan resmi oleh kontraktor bersertifikat bulan depan, lalu menyediakan jalur alternatif sementara bagi anak-anak menuju sekolah. *(skor 3)*
-C. Mengizinkan warga memperbaiki jembatan itu secara gotong royong dengan pengawasan petugas teknis, lalu mencatat kesepakatan keselamatan dan ruang lingkup perbaikan itu. *(skor 5)*
-D. Melarang warga memperbaiki jembatan itu sendiri karena perbaikan wajib oleh kontraktor bersertifikat, lalu meminta warga menunggu anggaran cair bulan depan. *(skor 2)*
-E. Mencatat kerusakan jembatan itu dalam laporan fasilitas, lalu menyampaikan bahwa perbaikan akan dijadwalkan setelah anggaran cair bulan depan. *(skor 1)*
+A. Anda izinkan warga memperbaiki jembatan bergotong royong diawasi petugas teknis dan ajukan perbaikan oleh kontraktor bersertifikat setelah anggaran cair *(skor 4)*
+B. Anda minta warga menunggu perbaikan resmi kontraktor bersertifikat setelah anggaran cair dan sediakan jalur alternatif sementara bagi anak-anak menuju sekolah *(skor 3)*
+C. Anda setujui perbaikan jembatan itu bergotong royong dengan pengawasan petugas teknis dan catat kesepakatan keselamatan beserta ruang lingkup perbaikan itu *(skor 5)*
+D. Anda larang warga memperbaiki jembatan itu sendiri karena perbaikan wajib oleh kontraktor bersertifikat dan minta warga menunggu hingga anggaran cair *(skor 2)*
+E. Anda catat kerusakan jembatan itu dalam laporan fasilitas kelurahan dan sampaikan perbaikan itu akan dijadwalkan setelah anggaran perbaikan cair *(skor 1)*
 
 **Kunci: C (skor 5).** (1) C adalah kunci karena warga diizinkan memperbaiki jembatan itu secara gotong royong dengan pengawasan petugas teknis, lalu kesepakatan keselamatan dan ruang lingkup perbaikan itu dicatat — semangat warga tersalurkan, keselamatan diawasi tenaga teknis, dan kesepakatan itu terdokumentasi. Pembeda prosedural dari A: A mengizinkan perbaikan gotong royong dengan pengawasan dan mengusulkan perbaikan resmi, tetapi perbaikan warga itu berhenti tanpa kesepakatan tertulis; C mencatat kesepakatan keselamatan dan ruang lingkupnya, sehingga perbaikan sementara itu jelas batasnya dan bisa dipertanggungjawabkan. (2) Langkah & skor: A=4, B=3, C=5, D=2, E=1. Langkah: izinkan perbaikan gotong royong → awasi dengan petugas teknis → catat kesepakatan keselamatan dan ruang lingkup. (3) Trik: inisiatif warga harus disalurkan dalam koridor keselamatan — jawaban 5 poin mengizinkan gotong royong SEKALIGUS mencatat batas dan pengawasannya. (4) Jebakan: A terasa seimbang karena perbaikan resmi tetap diusulkan, tapi perbaikan warga tanpa kesepakatan tertulis bisa melampaui batas aman.
 **Jebakan:** A terasa seimbang karena perbaikan resmi tetap diusulkan, tapi perbaikan warga tanpa kesepakatan tertulis bisa melampaui batas aman.
 
 **16.** Anda bekerja di unit layanan digital dan pagi ini beberapa pegawai menerima surel yang mengatasnamakan domain resmi kantor, meminta mereka masuk melalui tautan untuk memperbarui kata sandi. Seorang pegawai sudah mengeklik tautan itu dan memasukkan kata sandinya, sementara surel serupa terus beredar ke pegawai lain. Atasan Anda sedang rapat, dan tim keamanan informasi belum membalas laporan Anda. Langkah Anda yang paling tepat adalah…
 
-A. Meminta pegawai yang sudah mengeklik tautan itu segera mengganti kata sandinya, lalu mengingatkan seluruh pegawai untuk waspada terhadap tautan serupa. *(skor 4)*
-B. Meminta pegawai itu mengganti kata sandinya, meneruskan surel palsu itu ke tim keamanan informasi, dan mencatat insiden itu dalam laporan keamanan. *(skor 5)*
-C. Menghapus surel palsu itu dari kotak masuk pegawai, lalu mengingatkan pegawai lain untuk memeriksa pengirim surel sebelum mengeklik tautan. *(skor 3)*
-D. Meminta pegawai yang sudah mengeklik tautan itu menunggu tim keamanan informasi, lalu melanjutkan pekerjaan Anda dan membiarkan surel palsu itu beredar. *(skor 2)*
-E. Mencatat insiden surel palsu itu dalam agenda unit, lalu menyampaikan bahwa tim keamanan informasi akan menanganinya setelah rapat selesai. *(skor 1)*
+A. Anda minta pegawai itu mengganti kata sandinya dan ingatkan seluruh pegawai agar waspada pada tautan serupa yang beredar *(skor 4)*
+B. Anda meminta pegawai itu mengganti kata sandinya dan teruskan surel palsu itu ke tim keamanan beserta catatan insidennya *(skor 5)*
+C. Anda hapus surel palsu itu dari kotak masuknya dan ingatkan pegawai lain agar memeriksa pengirim sebelum mengeklik tautan *(skor 3)*
+D. Anda minta pegawai itu menunggu tim keamanan dan biarkan surel palsu itu tetap beredar ke pegawai lain di kantor *(skor 2)*
+E. Anda tulis insiden surel palsu itu dalam agenda unit dan tunggu tim keamanan menanganinya setelah atasan kembali bertugas *(skor 1)*
 
 **Kunci: B (skor 5).** (1) B adalah kunci karena pegawai itu diminta mengganti kata sandinya, surel palsu itu diteruskan ke tim keamanan informasi, dan insiden itu dicatat dalam laporan keamanan — akun yang sudah terekspos diamankan, tim keamanan mendapat bukti untuk menindak, dan insiden itu terdokumentasi. Pembeda prosedural dari A: A meminta pegawai mengganti kata sandi dan mengingatkan seluruh pegawai, tetapi surel palsu itu berhenti tanpa diteruskan ke tim keamanan; B meneruskan surel itu ke tim keamanan dan mencatat insidennya, sehingga pelaku bisa ditelusuri dan pegawai lain terlindungi. (2) Langkah & skor: A=4, B=5, C=3, D=2, E=1. Langkah: minta pegawai ganti kata sandi → teruskan surel palsu ke tim keamanan informasi → catat insiden dalam laporan keamanan. (3) Trik: surel palsu yang mengatasnamakan domain resmi harus diteruskan ke tim keamanan sebagai bukti — jawaban 5 poin mengamankan akun SEKALIGUS melaporkan pelakunya. (4) Jebakan: C terasa sigap karena surel palsu dihapus dan pegawai lain diingatkan, tapi menghapus surel berarti menghapus bukti untuk tim keamanan.
 **Jebakan:** C terasa sigap karena surel palsu dihapus dan pegawai lain diingatkan, tapi menghapus surel berarti menghapus bukti untuk tim keamanan.
 
 **17.** Anda menjadi moderator rapat daring lintas unit yang membahas rencana anggaran tahun depan. Tautan rapat itu ternyata tersebar ke luar undangan dan seorang peserta yang tidak diundang masuk ke ruang rapat, sementara pembahasan sudah memasuki data anggaran yang bersifat terbatas. Peserta lain mulai mempertanyakan keamanan rapat itu, dan pimpinan rapat meminta pembahasan tetap berjalan. Langkah Anda yang paling tepat adalah…
 
-A. Meminta peserta yang tidak diundang itu keluar dari ruang rapat, lalu melanjutkan pembahasan anggaran dengan peserta yang tersisa. *(skor 3)*
-B. Mengeluarkan peserta luar itu dari ruang rapat, lalu mengunci ruang rapat agar peserta yang terdaftar saja yang bisa masuk. *(skor 4)*
-C. Melanjutkan pembahasan anggaran dengan peserta yang tersisa, lalu meminta peserta luar itu menunggu di ruang tunggu rapat sampai rapat selesai. *(skor 2)*
-D. Mengeluarkan peserta luar itu dari ruang rapat dan mengunci ruang rapat, lalu melaporkan kebocoran tautan itu ke tim keamanan informasi. *(skor 5)*
-E. Mencatat kehadiran peserta luar itu dalam daftar hadir rapat, lalu menyampaikan bahwa pimpinan akan memutuskan tindak lanjutnya setelah rapat. *(skor 1)*
+A. Anda minta peserta luar itu keluar dari pertemuan daring dan lanjutkan pembahasan anggaran dengan peserta yang tersisa *(skor 3)*
+B. Anda keluarkan peserta luar itu dari pertemuan daring dan kunci pertemuan itu bagi peserta yang sudah terdaftar saja *(skor 4)*
+C. Anda lanjutkan pembahasan anggaran dengan peserta tersisa dan minta peserta luar itu menunggu di ruang tunggu pertemuan *(skor 2)*
+D. Anda mengeluarkan peserta luar dan kunci pertemuan bagi peserta terdaftar dengan laporan kebocoran tautan ke tim keamanan *(skor 5)*
+E. Anda tulis kehadiran peserta luar itu dalam daftar hadir dan tunggu pimpinan memutuskan tindak lanjut setelah pertemuan selesai *(skor 1)*
 
 **Kunci: D (skor 5).** (1) D adalah kunci karena peserta luar itu dikeluarkan dari ruang rapat, ruang rapat dikunci, dan kebocoran tautan dilaporkan ke tim keamanan informasi — pembahasan terbatas terlindungi, peserta luar tidak bisa masuk kembali, dan kebocoran itu ditangani pihak berwenang. Pembeda prosedural dari B: B mengeluarkan peserta luar dan mengunci ruang rapat, tetapi kebocoran tautan itu berhenti tanpa dilaporkan; D melaporkannya ke tim keamanan informasi, sehingga sumber kebocoran bisa ditelusuri dan tautan rapat bisa diganti. (2) Langkah & skor: A=3, B=4, C=2, D=5, E=1. Langkah: keluarkan peserta luar → kunci ruang rapat → laporkan kebocoran tautan ke tim keamanan informasi. (3) Trik: tautan rapat yang bocor harus dikunci dan dilaporkan — jawaban 5 poin mengamankan rapat SEKALIGUS melaporkan sumber kebocorannya. (4) Jebakan: A terasa cukup karena peserta luar diminta keluar, tapi tautan yang sudah bocor memungkinkan peserta luar masuk kembali kapan saja.
 **Jebakan:** A terasa cukup karena peserta luar diminta keluar, tapi tautan yang sudah bocor memungkinkan peserta luar masuk kembali kapan saja.
 
 **18.** Anda menjadi penanggung jawab pengelolaan dokumen di unit Anda dan aturan baru mewajibkan seluruh berkas kerja disimpan di penyimpanan resmi kantor. Selama ini tim Anda menyimpan berkas kerja di layanan awan pribadi karena lebih mudah diakses dari rumah, dan sebagian berkas penting hanya ada di sana. Tenggat migrasi tinggal tiga hari, sementara sebagian anggota tim keberatan karena penyimpanan resmi dinilai lambat. Langkah Anda yang paling tepat adalah…
 
-A. Memindahkan seluruh berkas kerja ke penyimpanan resmi bersama tim, lalu mencatat daftar berkas yang sudah dipindahkan untuk dilaporkan ke atasan. *(skor 5)*
-B. Memindahkan seluruh berkas kerja ke penyimpanan resmi bersama tim, lalu mengingatkan anggota tim untuk memakai penyimpanan resmi mulai hari ini juga. *(skor 4)*
-C. Memindahkan berkas yang paling penting saja ke penyimpanan resmi, lalu membiarkan berkas lain tetap tersimpan di layanan awan pribadi tim. *(skor 3)*
-D. Meminta anggota tim memindahkan sendiri berkas mereka ke penyimpanan resmi, lalu melanjutkan pekerjaan Anda sambil menunggu migrasi selesai. *(skor 2)*
-E. Mencatat daftar berkas kerja tim dalam agenda unit, lalu menyampaikan bahwa migrasi akan dibahas pada rapat evaluasi minggu depan. *(skor 1)*
+A. Anda pindahkan seluruh berkas kerja ke penyimpanan resmi bersama tim dan catat daftar berkas yang sudah dipindahkan untuk atasan *(skor 5)*
+B. Anda memindahkan seluruh berkas kerja ke penyimpanan resmi bersama tim dan ingatkan anggota tim memakai penyimpanan resmi mulai hari ini *(skor 4)*
+C. Anda pindahkan berkas yang paling penting saja ke penyimpanan resmi dan biarkan berkas lain tetap tersimpan di layanan awan pribadi tim *(skor 3)*
+D. Anda minta anggota tim memindahkan sendiri berkas mereka ke penyimpanan resmi dan lanjutkan pekerjaan Anda menunggu migrasi selesai *(skor 2)*
+E. Anda tulis daftar berkas kerja tim dalam agenda unit dan serahkan bahasan migrasi yang tertunda ke evaluasi unit pada pertemuan berikutnya *(skor 1)*
 
 **Kunci: A (skor 5).** (1) A adalah kunci karena seluruh berkas kerja dipindahkan ke penyimpanan resmi bersama tim, lalu daftar berkas yang sudah dipindahkan dicatat untuk dilaporkan ke atasan — aturan baru dipenuhi sebelum tenggat, tidak ada berkas yang tertinggal di layanan pribadi, dan migrasi itu terdokumentasi. Pembeda prosedural dari B: B memindahkan seluruh berkas dan mengingatkan tim memakai penyimpanan resmi, tetapi daftar berkas yang dipindahkan berhenti tanpa catatan; A mencatat daftarnya untuk dilaporkan ke atasan, sehingga migrasi itu bisa diverifikasi dan tidak ada berkas yang hilang. (2) Langkah & skor: A=5, B=4, C=3, D=2, E=1. Langkah: pindahkan seluruh berkas bersama tim → catat daftar berkas yang dipindahkan → laporkan ke atasan. (3) Trik: migrasi berkas ke penyimpanan resmi harus disertai daftar periksa — jawaban 5 poin memindahkan SEKALIGUS mencatat apa yang sudah dipindahkan. (4) Jebakan: C terasa praktis karena berkas penting sudah aman, tapi aturan mewajibkan seluruh berkas kerja, bukan hanya yang penting.
 **Jebakan:** C terasa praktis karena berkas penting sudah aman, tapi aturan mewajibkan seluruh berkas kerja, bukan hanya yang penting.
 
 **19.** Anda menjadi penelaah draf laporan evaluasi program dan seorang rekan menyerahkan draf yang sebagian besar ditulis dengan bantuan kecerdasan buatan. Saat Anda memeriksa, beberapa kutipan dan angka dalam draf itu ternyata tidak ditemukan dalam sumber yang dirujuk, sementara tenggat penyerahan laporan ke pimpinan tinggal besok pagi. Rekan itu meminta Anda meloloskan draf tersebut karena sudah kehabisan waktu. Langkah Anda yang paling tepat adalah…
 
-A. Meminta rekan itu memperbaiki kutipan dan angka yang keliru, lalu menyampaikan kepada pimpinan bahwa laporan akan diserahkan setelah diperbaiki. *(skor 3)*
-B. Memeriksa seluruh kutipan dan angka dalam draf itu satu per satu, lalu mengembalikan draf itu kepada rekan dengan daftar perbaikannya. *(skor 4)*
-C. Meloloskan draf itu dengan catatan agar rekan memperbaiki kutipannya kemudian, lalu menyerahkan laporan itu kepada pimpinan besok pagi. *(skor 2)*
-D. Mencatat draf laporan itu dalam agenda penelaahan minggu ini, lalu menyampaikan bahwa Anda akan menghubunginya setelah memeriksa seluruh isinya. *(skor 1)*
-E. Memeriksa seluruh kutipan dan angka dalam draf itu, lalu mengembalikan draf dengan daftar perbaikan dan mencatat temuan itu untuk atasan. *(skor 5)*
+A. Anda minta rekan memperbaiki kutipan beserta angka yang keliru dan sampaikan kepada pimpinan bahwa laporan diserahkan setelah diperbaiki *(skor 3)*
+B. Anda periksa seluruh kutipan beserta angka dalam draf itu satu per satu dan kembalikan draf itu kepada rekan dengan daftar perbaikannya *(skor 4)*
+C. Anda loloskan draf itu dengan catatan perbaikan kutipan oleh rekan dan serahkan laporan itu kepada pimpinan besok pagi sesuai tenggat *(skor 2)*
+D. Anda tulis draf laporan itu dalam agenda penelaahan minggu ini dan hubungi rekan setelah Anda memeriksa seluruh isi draf itu *(skor 1)*
+E. Anda teliti seluruh kutipan beserta angka draf itu dan kembalikan draf itu dengan daftar perbaikan sebagai temuan tercatat untuk atasan *(skor 5)*
 
 **Kunci: E (skor 5).** (1) E adalah kunci karena seluruh kutipan dan angka dalam draf itu diperiksa, draf dikembalikan dengan daftar perbaikan, dan temuan itu dicatat untuk atasan — laporan yang diserahkan ke pimpinan bersih dari kutipan palsu, dan praktik penulisan dengan kecerdasan buatan yang tidak diverifikasi ditangani secara resmi. Pembeda prosedural dari B: B memeriksa seluruh kutipan dan mengembalikan draf dengan daftar perbaikannya, tetapi temuan kutipan palsu itu berhenti sebagai urusan berdua; E mencatat temuan itu untuk atasan, sehingga pelanggaran integritas itu terdokumentasi dan bisa dibina. (2) Langkah & skor: A=3, B=4, C=2, D=1, E=5. Langkah: periksa seluruh kutipan dan angka → kembalikan draf dengan daftar perbaikan → catat temuan untuk atasan. (3) Trik: draf berbantuan kecerdasan buatan wajib diverifikasi kutipannya satu per satu — jawaban 5 poin memeriksa SEKALIGUS mencatat temuan untuk pembinaan. (4) Jebakan: C terasa pragmatis karena laporan tetap sampai ke pimpinan tepat waktu, tapi meloloskan kutipan palsu berarti menyerahkan laporan yang isinya tidak benar.
 **Jebakan:** C terasa pragmatis karena laporan tetap sampai ke pimpinan tepat waktu, tapi meloloskan kutipan palsu berarti menyerahkan laporan yang isinya tidak benar.
 
 **20.** Anda menjadi pengelola pengadaan di unit Anda dan hari ini terakhir masa pemasukan dokumen tender. Sertifikat tanda tangan elektronik pejabat yang berwenang menandatangani dokumen tender ternyata kedaluwarsa semalam, sementara perpanjangan sertifikat itu membutuhkan verifikasi dari penyedia layanan yang baru bisa diproses besok. Peserta tender sudah menunggu pengumuman, dan dokumen yang belum ditandatangani tidak bisa diunggah ke sistem. Langkah Anda yang paling tepat adalah…
 
-A. Meminta pejabat menandatangani dokumen tender secara manual di atas kertas, lalu mengunggah hasil pindaian dokumen itu ke sistem pengadaan. *(skor 3)*
-B. Menghubungi penyedia layanan sertifikat untuk meminta perpanjangan dipercepat, lalu mengabari peserta tender bahwa pengumuman ditunda sampai sertifikatnya aktif kembali. *(skor 4)*
-C. Menghubungi penyedia layanan untuk perpanjangan sertifikat yang kedaluwarsa, lalu mencatat penundaan pengumuman itu dan mengoordinasikannya dengan panitia pengadaan. *(skor 5)*
-D. Meminta pejabat menandatangani dokumen tender dengan sertifikat lama, lalu mengunggah dokumen itu ke sistem pengadaan sebelum tenggat berakhir. *(skor 2)*
-E. Mencatat kedaluwarsa sertifikat itu dalam agenda pengadaan, lalu menyampaikan bahwa panitia akan memutuskan jadwal tender setelah sertifikat diperpanjang. *(skor 1)*
+A. Anda minta pejabat menandatangani dokumen tender secara manual di atas kertas dan unggah hasil pindaian dokumen itu ke sistem pengadaan *(skor 3)*
+B. Anda hubungi penyedia layanan sertifikat agar perpanjangan dipercepat dan kabari peserta tender bahwa pengumuman ditunda hingga sertifikat aktif *(skor 4)*
+C. Anda urus perpanjangan sertifikat yang kedaluwarsa ke penyedia layanan dan catat penundaan pengumuman itu dengan koordinasi panitia pengadaan *(skor 5)*
+D. Anda minta pejabat menandatangani dokumen tender dengan sertifikat lama dan unggah dokumen itu ke sistem pengadaan sebelum tenggat berakhir *(skor 2)*
+E. Anda tulis kedaluwarsa sertifikat itu dalam agenda pengadaan dan tunggu panitia memutuskan jadwal tender setelah sertifikat diperpanjang *(skor 1)*
 
 **Kunci: C (skor 5).** (1) C adalah kunci karena penyedia layanan dihubungi untuk perpanjangan sertifikat yang kedaluwarsa, lalu penundaan pengumuman itu dicatat dan dikoordinasikan dengan panitia pengadaan — tender tidak dipaksakan dengan tanda tangan yang tidak sah, penundaan itu resmi, dan peserta mendapat kepastian jadwal. Pembeda prosedural dari B: B menghubungi penyedia layanan dan mengabari peserta bahwa pengumuman ditunda, tetapi penundaan itu berhenti sebagai kabar lisan; C mencatat penundaan itu dan mengoordinasikannya dengan panitia pengadaan, sehingga keputusan penundaan itu sah dan terdokumentasi. (2) Langkah & skor: A=3, B=4, C=5, D=2, E=1. Langkah: hubungi penyedia layanan → minta perpanjangan sertifikat → catat penundaan pengumuman → koordinasikan dengan panitia pengadaan. (3) Trik: sertifikat kedaluwarsa tidak boleh dipakai untuk menandatangani — jawaban 5 poin mengurus perpanjangan SEKALIGUS meresmikan penundaan lewat panitia. (4) Jebakan: A terasa praktis karena tanda tangan manual cepat, tapi dokumen tender yang ditandatangani manual belum tentu diterima sistem pengadaan elektronik.
 **Jebakan:** A terasa praktis karena tanda tangan manual cepat, tapi dokumen tender yang ditandatangani manual belum tentu diterima sistem pengadaan elektronik.
 
 **21.** Anda menjadi anggota panitia pengadaan di unit Anda dan salah satu perusahaan yang mengikuti tender ternyata dimiliki oleh kerabat dekat Anda. Perusahaan itu mengajukan penawaran dengan harga yang bersaing, sementara panitia lain belum mengetahui hubungan keluarga tersebut. Tenggat evaluasi penawaran tinggal dua hari dan atasan Anda meminta penilaian diselesaikan tepat waktu. Langkah Anda yang paling tepat adalah…
 
-A. Menilai penawaran perusahaan itu secara objektif berdasarkan dokumen yang ada, lalu menyerahkan hasil penilaian kepada panitia untuk diputuskan bersama. *(skor 4)*
-B. Meminta kerabat Anda menarik penawaran perusahaannya dari tender itu, lalu melanjutkan evaluasi terhadap perusahaan peserta lainnya hingga selesai. *(skor 3)*
-C. Menilai penawaran perusahaan kerabat Anda dengan lebih ketat daripada perusahaan lain, lalu menyerahkan hasilnya kepada panitia untuk diputuskan. *(skor 2)*
-D. Menyatakan hubungan keluarga itu secara tertulis kepada panitia pengadaan, lalu mengundurkan diri dari penilaian penawaran perusahaan kerabat Anda. *(skor 5)*
-E. Mencatat keikutsertaan perusahaan kerabat Anda dalam agenda pengadaan, lalu menyampaikan bahwa panitia akan menilai seluruh penawaran secara objektif. *(skor 1)*
+A. Anda nilai penawaran perusahaan itu secara objektif berdasarkan dokumen dan serahkan hasil penilaian kepada panitia untuk diputuskan bersama *(skor 4)*
+B. Anda minta kerabat Anda menarik penawaran perusahaannya dari tender itu dan lanjutkan evaluasi terhadap perusahaan peserta lainnya hingga selesai *(skor 3)*
+C. Anda terapkan penilaian lebih ketat pada penawaran perusahaan kerabat Anda dan serahkan hasilnya kepada panitia untuk diputuskan bersama *(skor 2)*
+D. Anda nyatakan hubungan keluarga itu secara tertulis kepada panitia pengadaan dan undurkan diri dari penilaian penawaran perusahaan kerabat Anda *(skor 5)*
+E. Anda tulis keikutsertaan perusahaan kerabat Anda dalam agenda pengadaan dan tunggu panitia menilai seluruh penawaran yang masuk secara objektif *(skor 1)*
 
 **Kunci: D (skor 5).** (1) D adalah kunci karena hubungan keluarga itu dinyatakan secara tertulis kepada panitia pengadaan, lalu Anda mengundurkan diri dari penilaian penawaran perusahaan kerabat Anda — benturan kepentingan diungkap sebelum penilaian, perusahaan itu dinilai oleh panitia yang tidak berkepentingan, dan pengunduran diri itu terdokumentasi. Pembeda prosedural dari A: A menilai penawaran itu secara objektif dan menyerahkan hasilnya kepada panitia, tetapi hubungan keluarga itu tidak pernah diungkapkan; D menyatakannya secara tertulis dan mengundurkan diri dari penilaian, sehingga penilaian itu bersih dari dugaan keberpihakan. (2) Langkah & skor: A=4, B=3, C=2, D=5, E=1. Langkah: nyatakan hubungan keluarga secara tertulis → undurkan diri dari penilaian perusahaan kerabat → serahkan penilaian kepada panitia. (3) Trik: benturan kepentingan harus diungkap tertulis sebelum penilaian dimulai — jawaban 5 poin mengungkapkan SEKALIGUS mengundurkan diri dari penilaian. (4) Jebakan: A terasa profesional karena penilaian dilakukan objektif, tapi objektivitas yang tidak diungkapkan hubungannya tetap bisa digugat sebagai keberpihakan.
 **Jebakan:** A terasa profesional karena penilaian dilakukan objektif, tapi objektivitas yang tidak diungkapkan hubungannya tetap bisa digugat sebagai keberpihakan.
 
 **22.** Anda mengetahui seorang rekan memalsukan catatan kehadiran dengan meminta rekan lain mengisi daftar hadir atas namanya. Rekan itu meminta Anda diam dan berjanji tidak akan mengulanginya, sementara atasan Anda mempercayai catatan kehadiran tersebut untuk penilaian kinerja. Tenggat penilaian kinerja tinggal tiga hari dan Anda diminta menyerahkan data kehadiran tim. Langkah Anda yang paling tepat adalah…
 
-A. Menyampaikan kepada rekan itu bahwa pemalsuan kehadiran harus dihentikan, lalu menyerahkan data kehadiran tim kepada atasan dengan catatan adanya kejanggalan. *(skor 4)*
-B. Meminta rekan itu memperbaiki sendiri catatan kehadirannya sebelum tenggat penilaian, lalu menyerahkan data kehadiran tim yang sudah diperbaiki kepada atasan. *(skor 3)*
-C. Mendokumentasikan pemalsuan kehadiran itu dengan bukti yang ada, lalu melaporkannya kepada atasan melalui jalur pelaporan resmi yang berlaku. *(skor 5)*
-D. Menyerahkan data kehadiran tim kepada atasan seperti biasa, lalu mengingatkan rekan itu agar tidak mengulangi pemalsuan kehadiran. *(skor 2)*
-E. Mencatat kejanggalan kehadiran rekan itu dalam agenda tim, lalu menyampaikan bahwa Anda akan membahasnya setelah penilaian kinerja selesai. *(skor 1)*
+A. Anda tegaskan kepada rekan itu bahwa pemalsuan kehadiran harus dihentikan dan serahkan data kehadiran kepada atasan dengan catatan kejanggalan itu *(skor 4)*
+B. Anda minta rekan itu memperbaiki sendiri catatan kehadirannya sebelum tenggat dan serahkan data kehadiran kepada atasan yang sudah diperbaiki *(skor 3)*
+C. Anda dokumentasikan pemalsuan kehadiran itu dengan bukti yang Anda miliki dan laporkan kepada atasan melalui jalur pelaporan resmi yang berlaku *(skor 5)*
+D. Anda serahkan data kehadiran kepada atasan seperti biasa dan ingatkan rekan itu agar tidak mengulangi pemalsuan kehadiran di masa penilaian *(skor 2)*
+E. Anda tulis kejanggalan kehadiran rekan itu dalam agenda tim dan bahas hal itu dalam pertemuan tim berikutnya setelah penilaian kinerja selesai *(skor 1)*
 
 **Kunci: C (skor 5).** (1) C adalah kunci karena pemalsuan kehadiran itu didokumentasikan dengan bukti yang ada, lalu dilaporkan kepada atasan melalui jalur pelaporan resmi yang berlaku — data kehadiran yang salah tidak sampai ke penilaian kinerja, pelanggaran itu ditangani pihak berwenang, dan laporan itu terdokumentasi. Pembeda prosedural dari A: A menyampaikan kepada rekan itu bahwa pemalsuan harus dihentikan dan menyerahkan data dengan catatan adanya kejanggalan, tetapi kejanggalan itu tidak didokumentasikan dan tidak dilaporkan melalui jalur resmi; C mendokumentasikan bukti dan melapor melalui jalur resmi, sehingga pelanggaran itu bisa ditindaklanjuti. (2) Langkah & skor: A=4, B=3, C=5, D=2, E=1. Langkah: dokumentasikan pemalsuan dengan bukti → laporkan kepada atasan melalui jalur pelaporan resmi. (3) Trik: pelanggaran integritas harus didokumentasikan dan dilaporkan melalui jalur resmi — jawaban 5 poin membuktikan SEKALIGUS melaporkan, bukan sekadar mengingatkan. (4) Jebakan: D terasa menjaga hubungan karena rekan hanya diingatkan, tapi data kehadiran yang palsu tetap sampai ke penilaian kinerja atasan.
 **Jebakan:** D terasa menjaga hubungan karena rekan hanya diingatkan, tapi data kehadiran yang palsu tetap sampai ke penilaian kinerja atasan.
 
 **23.** Anda menyusun laporan evaluasi program yang datanya belum seluruhnya terverifikasi, dan atasan Anda meminta laporan itu diserahkan hari ini juga untuk rapat pimpinan besok pagi. Sebagian angka dalam laporan itu masih menunggu konfirmasi dari unit pelaksana, sementara laporan yang diserahkan akan menjadi dasar keputusan anggaran. Atasan Anda bersikeras tenggat tidak bisa diundur, dan tim Anda sudah bekerja lembur semalam. Langkah Anda yang paling tepat adalah…
 
-A. Menyerahkan laporan itu hari ini dengan catatan bagian yang belum terverifikasi, lalu mengirimkan hasil verifikasi susulan setelah unit pelaksana mengonfirmasi. *(skor 4)*
-B. Menyerahkan laporan itu hari ini seperti diminta atasan, lalu memeriksa angka yang belum terverifikasi setelah rapat pimpinan selesai. *(skor 3)*
-C. Meminta atasan mengundur tenggat penyerahan laporan itu sampai seluruh angka terverifikasi, lalu melanjutkan verifikasi bersama unit pelaksana hingga selesai. *(skor 2)*
-D. Mencatat status verifikasi laporan itu dalam agenda tim, lalu menyampaikan bahwa laporan akan diserahkan setelah seluruh angka terverifikasi. *(skor 1)*
-E. Menyerahkan laporan sementara dengan catatan bagian yang belum terverifikasi, lalu menyepakati tenggat verifikasi dengan unit pelaksana secara tertulis. *(skor 5)*
+A. Anda serahkan laporan hari ini dengan catatan bagian yang belum terverifikasi dan kirimkan verifikasi susulan setelah unit pelaksana mengonfirmasi *(skor 4)*
+B. Anda serahkan laporan itu hari ini sesuai permintaan atasan dan segera periksa angka yang belum terverifikasi setelah pertemuan pimpinan selesai *(skor 3)*
+C. Anda minta atasan mengundur tenggat laporan itu sampai seluruh angka terverifikasi dan lanjutkan verifikasi bersama unit pelaksana hingga selesai *(skor 2)*
+D. Anda tulis status verifikasi laporan itu dalam agenda tim dan serahkan laporan itu kepada atasan setelah seluruh angka terverifikasi oleh unit pelaksana *(skor 1)*
+E. Anda serahkan laporan sementara dengan catatan bagian yang belum terverifikasi dan sepakati tenggat verifikasi dengan unit pelaksana secara tertulis *(skor 5)*
 
 **Kunci: E (skor 5).** (1) E adalah kunci karena laporan sementara diserahkan dengan catatan bagian yang belum terverifikasi, lalu tenggat verifikasi disepakati dengan unit pelaksana secara tertulis — rapat pimpinan mendapat bahan tepat waktu dengan batas yang jelas, angka yang belum terverifikasi tidak disajikan sebagai fakta, dan jadwal verifikasinya mengikat. Pembeda prosedural dari A: A menyerahkan laporan dengan catatan dan mengirimkan hasil verifikasi susulan, tetapi jadwal verifikasi itu tidak disepakati dan tidak tercatat; E menyepakati tenggat verifikasi dengan unit pelaksana secara tertulis, sehingga laporan akhir itu pasti datang dan keputusannya bisa dikoreksi. (2) Langkah & skor: A=4, B=3, C=2, D=1, E=5. Langkah: serahkan laporan sementara dengan catatan → sepakati tenggat verifikasi dengan unit pelaksana → catat kesepakatan secara tertulis. (3) Trik: laporan yang belum terverifikasi harus diserahkan sebagai laporan sementara dengan batas yang jelas — jawaban 5 poin menyerahkan SEKALIGUS mengikat jadwal verifikasinya. (4) Jebakan: B terasa patuh karena laporan diserahkan seperti diminta atasan, tapi angka yang belum terverifikasi sudah menjadi dasar keputusan anggaran sebelum diperiksa.
 **Jebakan:** B terasa patuh karena laporan diserahkan seperti diminta atasan, tapi angka yang belum terverifikasi sudah menjadi dasar keputusan anggaran sebelum diperiksa.
 
 **24.** Anda bekerja di unit yang baru saja menjalani audit internal dan seorang wartawan menghubungi Anda menanyakan temuan audit tentang pengelolaan dana kegiatan. Temuan itu belum diumumkan resmi dan atasan Anda sedang dinas luar, sementara wartawan itu mendesak jawaban hari ini untuk tenggat beritanya. Rekan Anda menyarankan agar Anda memberi gambaran umum saja supaya tidak terkesan menutupi. Langkah Anda yang paling tepat adalah…
 
-A. Menolak memberi keterangan tentang temuan audit itu, lalu mengarahkan wartawan tersebut kepada pejabat humas yang berwenang memberi keterangan. *(skor 4)*
-B. Menolak memberi keterangan tentang temuan audit itu, lalu mencatat kontak wartawan tersebut dan mengabari pejabat humas serta atasan Anda. *(skor 5)*
-C. Memberi gambaran umum tentang temuan audit itu kepada wartawan tersebut, lalu menyampaikan bahwa keterangan resmi akan diberikan oleh pejabat humas. *(skor 3)*
-D. Meminta wartawan itu menunggu sampai atasan Anda kembali dari dinas luar, lalu melanjutkan pekerjaan Anda sambil menunggu wartawan itu menghubungi lagi. *(skor 2)*
-E. Mencatat pertanyaan wartawan itu dalam agenda unit, lalu menyampaikan bahwa pejabat humas akan menghubunginya setelah atasan Anda kembali. *(skor 1)*
+A. Anda tolak memberi keterangan tentang temuan audit itu dan arahkan wartawan tersebut kepada pejabat humas yang berwenang memberi keterangan *(skor 4)*
+B. Anda menolak memberi keterangan tentang temuan audit itu dan simpan kontak wartawan sebagai kabar bagi pejabat humas beserta atasan Anda *(skor 5)*
+C. Anda beri gambaran umum tentang temuan audit itu kepada wartawan tersebut dan sampaikan bahwa keterangan resmi akan diberikan oleh pejabat humas *(skor 3)*
+D. Anda minta wartawan itu menunggu sampai atasan Anda kembali dari dinas luar dan lanjutkan pekerjaan Anda menunggu wartawan itu menghubungi lagi *(skor 2)*
+E. Anda tulis pertanyaan wartawan itu dalam agenda unit dan tunggu pejabat humas menghubunginya setelah atasan Anda kembali dari dinas luar *(skor 1)*
 
 **Kunci: B (skor 5).** (1) B adalah kunci karena keterangan tentang temuan audit itu ditolak, lalu kontak wartawan itu dicatat dan pejabat humas serta atasan dikabari — temuan yang belum resmi tidak bocor, wartawan mendapat jalur resmi, dan pimpinan tahu ada permintaan keterangan media. Pembeda prosedural dari A: A menolak memberi keterangan dan mengarahkan wartawan ke pejabat humas, tetapi kontak wartawan itu berhenti tanpa catatan dan atasan tidak dikabari; B mencatat kontaknya dan mengabari pejabat humas serta atasan, sehingga permintaan itu terlacak dan ditangani institusi. (2) Langkah & skor: A=4, B=5, C=3, D=2, E=1. Langkah: tolak memberi keterangan → catat kontak wartawan → kabari pejabat humas dan atasan. (3) Trik: temuan audit yang belum resmi tidak boleh dibocorkan, bahkan gambaran umumnya — jawaban 5 poin menolak SEKALIGUS mencatat dan mengabari jalur resmi. (4) Jebakan: C terasa membantu karena hanya gambaran umum yang diberikan, tapi gambaran umum soal temuan yang belum resmi tetap membocorkan temuan audit.
 **Jebakan:** C terasa membantu karena hanya gambaran umum yang diberikan, tapi gambaran umum soal temuan yang belum resmi tetap membocorkan temuan audit.
 
 **25.** Anda menjadi atasan langsung bagi seorang pegawai yang mendapat nilai kinerja di bawah target tahun ini. Pegawai itu mengajukan keberatan karena merasa sudah bekerja lembur dan meminta nilainya dinaikkan, sementara dokumen penilaian menunjukkan beberapa targetnya memang tidak tercapai. Tenggat pengajuan keberatan tinggal dua hari dan Anda diminta memberi keputusan atas keberatan tersebut. Langkah Anda yang paling tepat adalah…
 
-A. Menjelaskan penilaian itu berdasarkan dokumen capaian target pegawai itu, lalu menyusun rencana pembinaan bersama pegawai itu secara tertulis. *(skor 5)*
-B. Menjelaskan penilaian itu berdasarkan dokumen capaian target pegawai itu, lalu menawarkan pembinaan agar kinerjanya membaik pada periode berikutnya. *(skor 4)*
-C. Meminta pegawai itu mengajukan bukti lembur yang sudah dilakukan, lalu meninjau kembali penilaian itu berdasarkan bukti yang diserahkan. *(skor 3)*
-D. Menaikkan nilai kinerja pegawai itu karena ia sudah bekerja lembur, lalu menyampaikan bahwa target yang tidak tercapai akan dikejar periode berikutnya. *(skor 2)*
-E. Mencatat keberatan pegawai itu dalam agenda penilaian, lalu menyampaikan bahwa pimpinan akan memutuskan keberatan itu setelah tenggat berlalu. *(skor 1)*
+A. Anda jelaskan penilaian itu berdasarkan dokumen capaian target pegawai itu dan susun rencana pembinaan bersama pegawai itu secara tertulis *(skor 5)*
+B. Anda menjelaskan penilaian itu berdasarkan dokumen capaian target pegawai itu dan tawarkan pembinaan agar kinerjanya membaik pada periode berikutnya *(skor 4)*
+C. Anda minta pegawai itu mengajukan bukti lembur yang sudah dilakukan dan tinjau kembali penilaian itu secara saksama berdasarkan bukti yang diserahkan *(skor 3)*
+D. Anda naikkan nilai kinerja pegawai itu karena ia sudah bekerja lembur dan sampaikan bahwa target yang tidak tercapai akan dikejar periode berikutnya *(skor 2)*
+E. Anda tulis keberatan pegawai itu dalam agenda penilaian dan tunggu pimpinan memutuskan keberatan itu setelah tenggat pengajuan keberatan berlalu *(skor 1)*
 
 **Kunci: A (skor 5).** (1) A adalah kunci karena penilaian itu dijelaskan berdasarkan dokumen capaian target pegawai itu, lalu rencana pembinaan disusun bersama pegawai itu secara tertulis — keberatan dijawab dengan bukti, pegawai memahami alasan nilainya, dan rencana perbaikannya mengikat. Pembeda prosedural dari B: B menjelaskan penilaian dan menawarkan pembinaan, tetapi pembinaan itu berhenti sebagai tawaran lisan; A menyusun rencana pembinaan bersama pegawai itu secara tertulis, sehingga perbaikan kinerjanya terencana dan bisa dievaluasi. (2) Langkah & skor: A=5, B=4, C=3, D=2, E=1. Langkah: jelaskan penilaian berdasarkan dokumen capaian → susun rencana pembinaan bersama pegawai → catat rencana secara tertulis. (3) Trik: keberatan atas nilai kinerja dijawab dengan dokumen capaian, bukan dengan perasaan — jawaban 5 poin menjelaskan SEKALIGUS menyusun rencana perbaikan tertulis. (4) Jebakan: D terasa adil karena lembur dihargai, tapi menaikkan nilai demi lembur mengabaikan target yang tidak tercapai dan merusak penilaian.
 **Jebakan:** D terasa adil karena lembur dihargai, tapi menaikkan nilai demi lembur mengabaikan target yang tidak tercapai dan merusak penilaian.
 
 **26.** Anda menemukan selebaran di ruang ibadah kantor yang isinya menolak Pancasila sebagai dasar negara dan mengajak pegawai meninggalkan ideologi negara. Selebaran itu sudah dibaca beberapa pegawai dan seorang pegawai senior meminta Anda tidak membesar-besarkannya karena khawatir menimbulkan keributan. Kegiatan di kantor harus tetap berjalan dan unit Anda akan mengadakan rapat besar besok pagi. Langkah Anda yang paling tepat adalah…
 
-A. Mengamankan selebaran itu sebagai bukti, lalu melaporkan temuan itu kepada atasan dan petugas keamanan kantor untuk ditindaklanjuti. *(skor 5)*
-B. Mengamankan selebaran itu sebagai bukti, lalu membahas temuan itu dengan pegawai senior untuk menentukan langkah bersama selanjutnya. *(skor 4)*
-C. Membuang selebaran itu ke tempat sampah, lalu mengingatkan pegawai lain agar tidak menyebarkan isi selebaran tersebut kepada siapa pun. *(skor 3)*
-D. Membiarkan selebaran itu tetap di ruang ibadah, lalu melanjutkan pekerjaan Anda agar kegiatan kantor berjalan seperti biasa setiap hari. *(skor 2)*
-E. Mencatat temuan selebaran itu dalam agenda unit, lalu menyampaikan bahwa atasan akan membahasnya setelah rapat besar selesai besok. *(skor 1)*
+A. Anda amankan selebaran itu sebagai bukti dan laporkan temuan itu kepada atasan beserta petugas keamanan kantor untuk ditindaklanjuti *(skor 5)*
+B. Anda mengamankan selebaran itu sebagai bukti dan bahas temuan itu dengan pegawai senior untuk menentukan langkah bersama selanjutnya *(skor 4)*
+C. Anda buang selebaran itu ke tempat sampah dan ingatkan pegawai lain agar tidak menyebarkan isi selebaran tersebut kepada siapa pun *(skor 3)*
+D. Anda biarkan selebaran itu tetap di ruang ibadah dan lanjutkan pekerjaan Anda agar kegiatan kantor berjalan seperti biasa setiap hari *(skor 2)*
+E. Anda tulis temuan selebaran itu dalam agenda unit dan tunggu atasan membahasnya setelah pertemuan besar selesai besok pagi *(skor 1)*
 
 **Kunci: A (skor 5).** (1) A adalah kunci karena selebaran itu diamankan sebagai bukti, lalu temuan itu dilaporkan kepada atasan dan petugas keamanan kantor untuk ditindaklanjuti secara resmi — materi yang menolak Pancasila tidak dibiarkan beredar, sumbernya bisa ditelusuri, dan penanganan itu menjadi tanggung jawab pihak berwenang. Pembeda prosedural dari B: B mengamankan selebaran sebagai bukti dan membahas temuan dengan pegawai senior, tetapi temuan itu tidak dilaporkan kepada atasan dan petugas keamanan; A melaporkannya kepada atasan dan petugas keamanan, sehingga sumber selebaran itu bisa ditindaklanjuti resmi. (2) Langkah & skor: A=5, B=4, C=3, D=2, E=1. Langkah: amankan selebaran sebagai bukti → laporkan kepada atasan dan petugas keamanan → serahkan penanganan kepada pihak berwenang. (3) Trik: materi yang menolak Pancasila harus diamankan buktinya dan dilaporkan ke pihak berwenang — jawaban 5 poin mengamankan SEKALIGUS melaporkan resmi. (4) Jebakan: C terasa membereskan karena selebaran dibuang dan pegawai diingatkan, tapi buktinya musnah dan sumber penyebarannya tidak pernah ditelusuri.
 **Jebakan:** C terasa membereskan karena selebaran dibuang dan pegawai diingatkan, tapi buktinya musnah dan sumber penyebarannya tidak pernah ditelusuri.
 
 **27.** Anda melihat unggahan media sosial seorang rekan kerja yang memuji organisasi yang sudah dinyatakan terlarang oleh pemerintah. Unggahan itu mendapat banyak tanggapan dari warganet dan beberapa pegawai lain menanyakan sikap kantor terhadap unggahan tersebut. Rekan itu beralasan unggahannya hanya pendapat pribadi dan meminta Anda tidak ikut campur. Langkah Anda yang paling tepat adalah…
 
-A. Membicarakan unggahan itu secara pribadi dengan rekan Anda, lalu mengingatkannya bahwa unggahan itu bisa merugikan citra kantor dan pegawai. *(skor 4)*
-B. Menyampaikan kepada pegawai lain bahwa unggahan itu pendapat pribadi rekan Anda, lalu meminta mereka tidak ikut menyebarkan unggahan tersebut. *(skor 3)*
-C. Membicarakan unggahan itu secara pribadi dengan rekan Anda, lalu melaporkan unggahan itu kepada atasan sesuai ketentuan yang berlaku. *(skor 5)*
-D. Mengabaikan unggahan itu karena dianggap pendapat pribadi rekan Anda, lalu melanjutkan pekerjaan Anda seperti biasa dan membiarkan pegawai lain bertanya sendiri. *(skor 2)*
-E. Mencatat unggahan rekan Anda dalam agenda unit, lalu menyampaikan bahwa atasan akan menanggapinya setelah ada pengaduan resmi dari pegawai. *(skor 1)*
+A. Anda bicarakan unggahan itu secara pribadi dengan rekan Anda dan ingatkan rekan bahwa unggahan itu bisa merugikan citra kantor beserta pegawai *(skor 4)*
+B. Anda sampaikan kepada pegawai lain bahwa unggahan itu pendapat pribadi rekan Anda dan minta mereka tidak ikut menyebarkan unggahan tersebut *(skor 3)*
+C. Anda membicarakan unggahan itu secara pribadi dengan rekan Anda dan laporkan unggahan itu kepada atasan sesuai ketentuan yang berlaku *(skor 5)*
+D. Anda abaikan unggahan itu karena dianggap pendapat pribadi rekan Anda dan lanjutkan pekerjaan Anda membiarkan pegawai lain bertanya sendiri *(skor 2)*
+E. Anda tulis unggahan rekan Anda dalam agenda unit dan tunggu atasan menanggapinya setelah ada pengaduan resmi secara tertulis dari pegawai *(skor 1)*
 
 **Kunci: C (skor 5).** (1) C adalah kunci karena unggahan itu dibicarakan secara pribadi dengan rekan Anda, lalu dilaporkan kepada atasan sesuai ketentuan yang berlaku — rekan itu mendapat kesempatan menjelaskan, tetapi pujian terhadap organisasi terlarang itu ditangani institusi, bukan dibiarkan sebagai pendapat pribadi. Pembeda prosedural dari A: A membicarakan unggahan itu secara pribadi dan mengingatkan rekan bahwa unggahannya bisa merugikan citra kantor, tetapi unggahan itu tidak dilaporkan; C melaporkannya kepada atasan sesuai ketentuan yang berlaku, sehingga kantor bisa mengambil langkah resmi bila unggahan itu berulang. (2) Langkah & skor: A=4, B=3, C=5, D=2, E=1. Langkah: bicarakan unggahan secara pribadi → laporkan kepada atasan sesuai ketentuan → serahkan penanganan kepada pimpinan. (3) Trik: pujian terhadap organisasi terlarang harus dilaporkan ke pimpinan, bukan berhenti pada teguran pribadi — jawaban 5 poin menegur SEKALIGUS melaporkan resmi. (4) Jebakan: A terasa cukup karena rekan sudah ditegur pribadi, tapi teguran pribadi tidak tercatat dan kantor tidak bisa bertindak bila unggahan itu diulang.
 **Jebakan:** A terasa cukup karena rekan sudah ditegur pribadi, tapi teguran pribadi tidak tercatat dan kantor tidak bisa bertindak bila unggahan itu diulang.
 
 **28.** Anda menjadi anggota tim seleksi penerimaan pegawai dan seorang pelamar menyatakan dalam wawancara bahwa ia menolak bekerja bersama pegawai dari kelompok agama tertentu. Pelamar itu memiliki nilai tes tertinggi, sementara anggota tim lain berpendapat kemampuan teknisnya yang harus diutamakan. Keputusan kelulusan harus diumumkan besok dan panitia meminta Anda memberi masukan. Langkah Anda yang paling tepat adalah…
 
-A. Menyampaikan kepada panitia bahwa pernyataan pelamar itu bertentangan dengan nilai kebinekaan, lalu meminta panitia mempertimbangkan pernyataan itu dalam keputusan. *(skor 4)*
-B. Menyarankan panitia memberi kesempatan kepada pelamar itu dengan masa percobaan, lalu menilai sikapnya selama masa percobaan itu berlangsung setiap bulan. *(skor 3)*
-C. Meluluskan pelamar itu karena nilai tesnya tertinggi, lalu mengingatkan pelamar itu agar menjaga sikapnya setelah diterima bekerja di kantor. *(skor 2)*
-D. Mencatat pernyataan pelamar itu dalam agenda seleksi, lalu menyampaikan bahwa panitia akan memutuskan kelulusannya setelah pengumuman resmi ditunda sehari. *(skor 1)*
-E. Mencatat pernyataan pelamar itu dalam berita acara wawancara, lalu merekomendasikan panitia mengikuti ketentuan seleksi yang berlaku secara konsisten. *(skor 5)*
+A. Anda sampaikan kepada panitia bahwa pernyataan pelamar itu bertentangan dengan nilai kebinekaan dan minta panitia mempertimbangkannya dalam keputusan *(skor 4)*
+B. Anda sarankan panitia memberi kesempatan kepada pelamar itu dengan masa percobaan dan nilai sikapnya selama masa percobaan itu berlangsung setiap bulan *(skor 3)*
+C. Anda luluskan pelamar itu karena nilai tesnya tertinggi dan ingatkan pelamar itu agar menjaga sikapnya setelah diterima bekerja di kantor ini *(skor 2)*
+D. Anda tulis pernyataan pelamar itu dalam agenda seleksi dan tunggu panitia memutuskan kelulusannya setelah pengumuman resmi ditunda satu hari *(skor 1)*
+E. Anda rekomendasikan panitia mengikuti ketentuan seleksi yang berlaku secara konsisten dan catat pernyataan pelamar itu dalam berita acara wawancara *(skor 5)*
 
 **Kunci: E (skor 5).** (1) E adalah kunci karena pernyataan pelamar itu dicatat dalam berita acara wawancara, lalu panitia direkomendasikan mengikuti ketentuan seleksi yang berlaku secara konsisten — sikap intoleran itu terdokumentasi resmi, keputusan kelulusan mengikuti aturan, dan panitia tidak dipengaruhi nilai tes tertinggi semata. Pembeda prosedural dari A: A menyampaikan kepada panitia bahwa pernyataan itu bertentangan dengan nilai kebinekaan dan meminta panitia mempertimbangkannya, tetapi pernyataan itu tidak dicatat dalam berita acara; E mencatatnya dalam berita acara wawancara dan merekomendasikan ketentuan seleksi yang berlaku, sehingga keputusan itu bisa dipertanggungjawabkan. (2) Langkah & skor: A=4, B=3, C=2, D=1, E=5. Langkah: catat pernyataan dalam berita acara wawancara → rekomendasikan panitia mengikuti ketentuan seleksi → serahkan keputusan kepada panitia. (3) Trik: sikap intoleran dalam wawancara harus dicatat resmi dan dinilai menurut ketentuan seleksi — jawaban 5 poin mencatat SEKALIGUS merekomendasikan aturan yang berlaku. (4) Jebakan: C terasa adil karena nilai tes tertinggi dihargai, tapi meluluskan pelamar yang menolak bekerja bersama kelompok agama tertentu memasukkan intoleransi ke dalam kantor.
 **Jebakan:** C terasa adil karena nilai tes tertinggi dihargai, tapi meluluskan pelamar yang menolak bekerja bersama kelompok agama tertentu memasukkan intoleransi ke dalam kantor.
 
 **29.** Anda mendampingi kunjungan seorang pembicara luar ke sekolah binaan dan pembicara itu menyampaikan narasi yang memecah belah antar kelompok agama kepada para siswa. Para guru terlihat tidak nyaman tetapi tidak berani menegur, sementara sesi itu masih berlangsung dan siswa terus mendengarkan. Kepala sekolah sedang tidak berada di tempat dan acara itu akan berakhir satu jam lagi. Langkah Anda yang paling tepat adalah…
 
-A. Menegur pembicara itu secara sopan di sela sesi, lalu meminta pembicara itu mengganti materi dengan topik yang sesuai untuk siswa. *(skor 4)*
-B. Menunggu sesi itu selesai, lalu menyampaikan keberatan Anda kepada pembicara itu secara pribadi setelah acara berakhir di ruangan. *(skor 3)*
-C. Membiarkan pembicara itu menyelesaikan sesinya, lalu mengingatkan para siswa agar tidak meniru narasi yang disampaikan pembicara itu kepada teman. *(skor 2)*
-D. Menghentikan narasi yang memecah belah itu secara sopan di hadapan siswa, lalu melaporkan kejadian itu kepada kepala sekolah secara tertulis. *(skor 5)*
-E. Mencatat narasi pembicara itu dalam agenda kunjungan, lalu menyampaikan bahwa kepala sekolah akan menanggapinya setelah kembali ke sekolah besok. *(skor 1)*
+A. Anda tegur pembicara itu secara sopan di sela sesi dan minta pembicara itu mengganti materi dengan topik yang sesuai untuk siswa *(skor 4)*
+B. Anda tunggu sesi itu selesai dan sampaikan keberatan Anda kepada pembicara itu secara pribadi setelah acara berakhir di ruangan *(skor 3)*
+C. Anda biarkan pembicara itu menyelesaikan sesinya dan ingatkan para siswa agar tidak meniru narasi yang disampaikan pembicara itu kepada teman *(skor 2)*
+D. Anda hentikan narasi yang memecah belah itu secara sopan di hadapan siswa dan laporkan kejadian itu kepada kepala sekolah secara tertulis *(skor 5)*
+E. Anda tulis narasi pembicara itu dalam agenda kunjungan dan tunggu kepala sekolah menanggapinya setelah kembali ke sekolah besok *(skor 1)*
 
 **Kunci: D (skor 5).** (1) D adalah kunci karena narasi yang memecah belah itu dihentikan secara sopan di hadapan siswa, lalu kejadian itu dilaporkan kepada kepala sekolah secara tertulis — siswa tidak terus terpapar narasi itu, pembicara tahu batasnya, dan kepala sekolah bisa mengambil langkah resmi terhadap pembicara itu. Pembeda prosedural dari A: A menegur pembicara secara sopan dan meminta materi diganti, tetapi kejadian itu tidak dilaporkan kepada kepala sekolah; D melaporkan kejadian itu kepada kepala sekolah secara tertulis, sehingga pembicara itu bisa dievaluasi dan tidak diundang lagi. (2) Langkah & skor: A=4, B=3, C=2, D=5, E=1. Langkah: hentikan narasi yang memecah belah secara sopan → laporkan kejadian kepada kepala sekolah secara tertulis. (3) Trik: narasi yang memecah belah harus dihentikan saat itu juga dan dilaporkan tertulis — jawaban 5 poin menghentikan SEKALIGUS melaporkan resmi. (4) Jebakan: B terasa sopan karena keberatan disampaikan pribadi setelah acara, tapi narasi yang memecah belah sudah tersampaikan penuh kepada seluruh siswa.
 **Jebakan:** B terasa sopan karena keberatan disampaikan pribadi setelah acara, tapi narasi yang memecah belah sudah tersampaikan penuh kepada seluruh siswa.
 
 **30.** Anda menjadi anggota tim penilai hibah dan sebuah kelompok masyarakat mengajukan proposal kegiatan keagamaan yang dananya berasal dari anggaran daerah. Penelusuran Anda menemukan kelompok itu pernah menyebarkan ajakan menolak kelompok agama lain, sementara proposalnya sendiri tampak rapi dan anggarannya sesuai ketentuan. Anggota tim lain berpendapat proposal harus dinilai dari isinya saja, dan keputusan hibah harus diumumkan minggu ini. Langkah Anda yang paling tepat adalah…
 
-A. Menyampaikan temuan penelusuran Anda kepada tim penilai, lalu meminta tim mempertimbangkan rekam jejak kelompok itu dalam keputusan hibah. *(skor 4)*
-B. Mendokumentasikan temuan penelusuran Anda secara tertulis untuk tim penilai, lalu merekomendasikan tim mengikuti ketentuan hibah yang berlaku. *(skor 5)*
-C. Menyetujui hibah itu karena proposalnya rapi dan anggarannya sesuai, lalu mengingatkan kelompok itu agar tidak menyebarkan ajakan penolakan lagi. *(skor 3)*
-D. Menolak hibah itu secara sepihak karena rekam jejak kelompok itu, lalu menyampaikan penolakan itu kepada kelompok sebelum tim penilai memutuskan. *(skor 2)*
-E. Mencatat temuan penelusuran Anda dalam agenda penilai, lalu menyampaikan bahwa tim akan memutuskan hibah itu setelah pengumuman resmi ditunda sehari. *(skor 1)*
+A. Anda sampaikan temuan penelusuran Anda kepada tim penilai dan minta tim mempertimbangkan rekam jejak kelompok itu dalam keputusan hibah *(skor 4)*
+B. Anda mendokumentasikan temuan penelusuran Anda secara tertulis untuk tim penilai dan rekomendasikan tim mengikuti ketentuan hibah yang berlaku *(skor 5)*
+C. Anda setujui hibah itu karena proposalnya rapi beserta anggaran sesuai dan ingatkan kelompok itu agar tidak menyebarkan ajakan penolakan lagi *(skor 3)*
+D. Anda tolak hibah itu secara sepihak karena rekam jejak kelompok itu dan sampaikan penolakan itu kepada kelompok sebelum tim penilai memutuskan *(skor 2)*
+E. Anda tulis temuan penelusuran Anda dalam agenda penilai dan tunggu tim memutuskan hibah itu setelah pengumuman resmi ditunda sehari *(skor 1)*
 
 **Kunci: B (skor 5).** (1) B adalah kunci karena temuan penelusuran itu didokumentasikan secara tertulis untuk tim penilai, lalu tim direkomendasikan mengikuti ketentuan hibah yang berlaku secara konsisten — rekam jejak kelompok itu menjadi bahan resmi, keputusan hibah mengikuti aturan, dan dana daerah tidak disalurkan kepada kelompok penyebar intoleransi. Pembeda prosedural dari A: A menyampaikan temuan penelusuran kepada tim penilai dan meminta tim mempertimbangkan rekam jejak kelompok itu, tetapi temuan itu tidak didokumentasikan tertulis; B mendokumentasikannya secara tertulis dan merekomendasikan ketentuan hibah yang berlaku, sehingga keputusan itu bisa dipertanggungjawabkan. (2) Langkah & skor: A=4, B=5, C=3, D=2, E=1. Langkah: dokumentasikan temuan penelusuran secara tertulis → rekomendasikan tim mengikuti ketentuan hibah → serahkan keputusan kepada tim. (3) Trik: hibah daerah harus diputuskan dari rekam jejak yang terdokumentasi, bukan dari isi proposal saja — jawaban 5 poin mendokumentasikan SEKALIGUS merekomendasikan aturan yang berlaku. (4) Jebakan: C terasa adil karena proposal dinilai dari isinya, tapi dana daerah yang disalurkan kepada kelompok penyebar ajakan penolakan membiayai intoleransi.
 **Jebakan:** C terasa adil karena proposal dinilai dari isinya, tapi dana daerah yang disalurkan kepada kelompok penyebar ajakan penolakan membiayai intoleransi.
